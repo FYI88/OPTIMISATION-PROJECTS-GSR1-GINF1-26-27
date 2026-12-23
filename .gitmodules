@@ -1,0 +1,11 @@
+[submodule "resources/dymos"]
+	path = resources/dymos
+	url = https://github.com/OpenMDAO/dymos.git
+
+[submodule "resources/racetrajectory"]
+	path = resources/racetrajectory
+	url = https://github.com/TUMFTM/global_racetrajectory_optimization.git
+
+[submodule "resources/pdm4ar"]
+	path = resources/pdm4ar
+	url = https://github.com/PDM4AR/exercises.git

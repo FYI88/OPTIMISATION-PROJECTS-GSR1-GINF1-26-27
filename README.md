@@ -2,9 +2,9 @@
 
 **ENSA Tanger · GSR1 & GINF1 · 2026–2027**
 
-[![PDF](https://img.shields.io/badge/Catalogue-PDF-6F42C1?style=flat-square&logo=adobeacrobatreader&logoColor=white)](Projets-optimisation-selection.pdf) ![Projets](https://img.shields.io/badge/Projets-13-24292f?style=flat-square) ![Prioritaires](https://img.shields.io/badge/Prioritaires-12-eab308?style=flat-square) ![Classes](https://img.shields.io/badge/GSR1%20%26%20GINF1-2026--2027-2563eb?style=flat-square) [![GitHub](https://img.shields.io/badge/FYI88-GitHub-6F42C1?style=flat-square&logo=github&logoColor=white)](https://github.com/FYI88)
+[![PDF](https://img.shields.io/badge/Catalogue-PDF-6F42C1?style=flat-square&logo=adobeacrobatreader&logoColor=white)](Projets-optimisation-selection.pdf) ![Projets](https://img.shields.io/badge/Projets-13-24292f?style=flat-square) ![Prioritaires (11)](https://img.shields.io/badge/Prioritaires-11-eab308?style=flat-square) ![Classes](https://img.shields.io/badge/GSR1%20%26%20GINF1-2026--2027-2563eb?style=flat-square) [![GitHub](https://img.shields.io/badge/FYI88-GitHub-6F42C1?style=flat-square&logo=github&logoColor=white)](https://github.com/FYI88)
 
-Répertoire de rapports étudiants, d’énoncés et de ressources pour le module d’optimisation. Les **12 sujets prioritaires** sont marqués en jaune dans le PDF. Les huit rapports AA222 sont des études réalisées par des étudiants, pas des énoncés de cours.
+Répertoire de rapports étudiants, d’énoncés et de ressources pour le module d’optimisation. Les **11 sujets prioritaires** sont marqués en jaune dans le PDF. Les huit rapports AA222 sont des études réalisées par des étudiants, pas des énoncés de cours.
 
 > **[Consulter le PDF](Projets-optimisation-selection.pdf)** · Compilation : [Chetaine Younes](https://github.com/FYI88) · 23 décembre 2026
 
@@ -35,7 +35,7 @@ Répertoire de rapports étudiants, d’énoncés et de ressources pour le modul
 | 06 | 🟨 **West : Implantation de parc éolien** | Rapport | Maximiser la production sous contraintes d’espacement ; pattern search et recuit simulé. | [Source](https://aa222.stanford.edu/wp-content/uploads/2019/04/JRWEST_AA222_final_report.pdf) · [Benchmark indépendant](https://github.com/jaredthomas68/thomas2022-8-opt-algs-wflop) · [FLOWFarm](https://flow.byu.edu/FLOWFarm.jl/Tutorial/) |
 | 07 | 🟨 **Corso : Modélisation du blackout RF** | Rapport | Optimisation d’un critère électrostatique ; pas une mesure directe de la réception radio. | [Source](https://aa222.stanford.edu/wp-content/uploads/2019/04/Corso_AA222_FinalReport.pdf) |
 | 08 | 🟨 **Briere et Salazar : Réseau de capteurs sismiques** | Rapport | Placement de capteurs d’étude de faille ; ne constitue pas une prédiction validée des séismes. | [Source](https://aa222.stanford.edu/wp-content/uploads/2019/04/briere_salazar.pdf) |
-| 09 | 🟨 **AA222 Project 2 : Comparaison d’optimiseurs** | Énoncé + code | Algorithmes sous contraintes ; cas de test Python et Julia. | [Source](https://github.com/sisl/AA222Project2) |
+| 09 | **AA222 Project 2 : Comparaison d’optimiseurs** | Énoncé + code | Algorithmes sous contraintes ; cas de test Python et Julia. | [Source](https://github.com/sisl/AA222Project2) |
 
 ### Georgia Tech · SMDO Group / AE6310
 
@@ -58,7 +58,7 @@ Répertoire de rapports étudiants, d’énoncés et de ressources pour le modul
 
 ## Codes et données
 
-Les liens ci-dessous donnent accès aux dépôts et fichiers d’origine. Les bibliothèques de simulation et les benchmarks complémentaires ne sont pas les solutions des rapports AA222.
+Les liens ci-dessous donnent accès aux dépôts et fichiers d’origine. Dymos, TUMFTM et PDM4AR sont également référencés dans `resources/` comme sous-modules Git, à une révision précise. Les bibliothèques de simulation et les benchmarks complémentaires ne sont pas les solutions des rapports AA222.
 
 | Ressource | Contenu | Licence / statut |
 |---|---|---|
@@ -71,14 +71,21 @@ Les liens ci-dessous donnent accès aux dépôts et fichiers d’origine. Les bi
 
 ### Récupérer les codes
 
-Les dépôts externes peuvent être consultés ou clonés séparément, en conservant les licences d’origine. Par exemple :
+Récupérer le catalogue **avec les trois dépôts de code** en une commande (les sources sont téléchargées depuis leurs dépôts officiels) :
 
 ```bash
-git clone https://github.com/sisl/AA222Project2.git
-git clone https://github.com/OpenMDAO/dymos.git
-git clone https://github.com/TUMFTM/global_racetrajectory_optimization.git
-git clone https://github.com/PDM4AR/exercises.git
+git clone --recurse-submodules https://github.com/FYI88/OPTIMISATION-PROJECTS-GSR1-GINF1-26-27.git
 ```
+
+Si le catalogue est déjà cloné : `git submodule update --init`. Les sous-modules ne sont pas inclus dans le ZIP GitHub standard.
+
+| Sous-module | Révision fixée |
+|---|---|
+| [resources/dymos](resources/dymos) | [`daeee14`](https://github.com/OpenMDAO/dymos/commit/daeee14c451694fc29f0f510457e2d5eac967efc) |
+| [resources/racetrajectory](resources/racetrajectory) | [`a9995e2`](https://github.com/TUMFTM/global_racetrajectory_optimization/commit/a9995e2f5407f22eb7fb9dceac2b71a35276bb41) |
+| [resources/pdm4ar](resources/pdm4ar) | [`eeee5d3`](https://github.com/PDM4AR/exercises/commit/eeee5d3d266067d7ebb5df888add24fba814fe63) |
+
+Pour AA222 Project 2, consulter le [dépôt officiel](https://github.com/sisl/AA222Project2) séparément. Il n'est pas redistribué ici.
 
 Pour Varsovie, télécharger l’[archive OptoFoil](https://itlims-zsis.meil.pw.edu.pl/pomoce/OPTYM/2023/Projects/P2/OptoFoil.zip). Les données de PDM4AR et de Berlin sont également accessibles dans le tableau du catalogue. Les dépendances et instructions d’installation sont propres à chaque dépôt.
 
@@ -88,4 +95,4 @@ Pour Varsovie, télécharger l’[archive OptoFoil](https://itlims-zsis.meil.pw.
 2. Reproduire le cas de référence et définir la fonction objectif, les variables et les contraintes.
 3. Comparer une amélioration à la méthode de référence en conservant les mêmes données et contraintes.
 
-Les documents, codes et données externes restent attribués à leurs auteurs et soumis à leurs propres conditions. Ce dépôt contient une compilation des références, sans réédition des travaux universitaires ni des solutions. L’accès public à une ressource ne garantit pas son droit de redistribution.
+Les documents, codes et données externes restent attribués à leurs auteurs et soumis à leurs propres conditions. Ce dépôt contient une compilation des références et des liens Git vers des sources externes, sans réédition des travaux universitaires ni des solutions. L’accès public à une ressource ne garantit pas son droit de redistribution.
