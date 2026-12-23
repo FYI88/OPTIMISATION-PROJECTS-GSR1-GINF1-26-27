@@ -79,5 +79,12 @@
       "label": "Starter officiel",
       "url": "https://github.com/PDM4AR/exercises/tree/eeee5d3d266067d7ebb5df888add24fba814fe63"
     }
+  ],
+  "vendored": [
+    {
+      "path": "code/pdm4ar-ex14",
+      "provenance": "code/pdm4ar-ex14/UPSTREAM.json",
+      "license": "GPL-3.0"
+    }
   ]
 }

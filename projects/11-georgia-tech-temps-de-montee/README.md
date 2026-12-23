@@ -4,6 +4,10 @@
 
 Projet de commande optimale d’un avion.
 
+## Fichiers disponibles directement dans GitHub
+
+- [Composant atmosphérique Dymos : atmos_1976.py](code/dymos-atmosphere/dymos/models/atmosphere/atmos_1976.py) (Apache-2.0), composant complémentaire autorisé par l’énoncé. Ne pas confondre avec un solveur autorisé.
+
 ## Démarrer
 
 Depuis la racine du dépôt :

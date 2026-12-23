@@ -4,6 +4,12 @@
 
 Optimisation simultanée de la trajectoire et des commandes sous contraintes physiques.
 
+## Fichiers disponibles directement dans GitHub
+
+- [Dymos : code Python de simulation d’un temps au tour](code/dymos-racecar/dymos/examples/racecar/) (Apache-2.0).
+- [TUM : code de trajectoire, optimisation du temps et paramètres](code/tum-racetrajectory/) (LGPL-3.0).
+- Les deux sont des compléments, pas le starter Georgia Tech. Les données de circuit externes restent téléchargeables ; le sous-module complet permet de récupérer les dépendances et données de l’amont.
+
 ## Démarrer
 
 Depuis la racine du dépôt :

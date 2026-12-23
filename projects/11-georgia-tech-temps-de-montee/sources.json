@@ -40,5 +40,12 @@
       "label": "Atmospheric Calculator",
       "url": "https://www.digitaldutch.com/atmoscalc/"
     }
+  ],
+  "vendored": [
+    {
+      "path": "code/dymos-atmosphere",
+      "provenance": "code/dymos-atmosphere/UPSTREAM.json",
+      "license": "Apache-2.0"
+    }
   ]
 }

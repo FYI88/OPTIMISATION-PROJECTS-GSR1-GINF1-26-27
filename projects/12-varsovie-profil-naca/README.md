@@ -4,6 +4,11 @@
 
 Gradient et pénalités : portance, traînée, moment et épaisseur. XFOIL produit les coefficients numériques ; pas de jeu de mesures fourni avec le projet.
 
+## Fichiers disponibles directement dans GitHub
+
+- [XFOIL 6.996, sources Fortran du moteur](code/xfoil-6.996/src/) (GPL-2.0-or-later), version complémentaire distincte du binaire du cours.
+- Le C++ OptoFoil et son énoncé d’origine restent dans l’archive et le PDF à télécharger : la licence de redistribution de ces deux éléments n’a pas été établie.
+
 ## Démarrer
 
 Depuis la racine du dépôt :

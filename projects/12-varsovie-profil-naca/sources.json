@@ -38,5 +38,12 @@
       "label": "Exercice 3",
       "url": "https://itlims-zsis.meil.pw.edu.pl/pomoce/OPTYM/2023/Projects/P2/Project_No2.pdf#page=4"
     }
+  ],
+  "vendored": [
+    {
+      "path": "code/xfoil-6.996",
+      "provenance": "code/xfoil-6.996/UPSTREAM.json",
+      "license": "GPL-2.0-or-later"
+    }
   ]
 }

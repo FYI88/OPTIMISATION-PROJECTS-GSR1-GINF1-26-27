@@ -4,6 +4,10 @@
 
 LQR, MPC et commande à gains programmés ; suivi d’une trajectoire donnée, pas minimisation du temps au tour.
 
+## Fichiers disponibles directement dans GitHub
+
+Complément commun : [modèle automobile Dymos](../10-georgia-tech-temps-au-tour/code/dymos-racecar/dymos/examples/racecar/), disponible directement dans le dépôt. Il ne s’agit pas du code original de Wheeler.
+
 ## Démarrer
 
 Depuis la racine du dépôt :

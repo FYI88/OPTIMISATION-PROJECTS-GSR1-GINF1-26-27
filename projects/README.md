@@ -1,6 +1,8 @@
 # Dossiers de projets
 
-Chaque dossier contient une fiche de démarrage et un manifeste des sources. Les fichiers externes sont récupérés depuis les auteurs dans `materials/`. Les fichiers déjà redistribuables inclus dans `data/` portent leur licence.
+[Voir les fichiers effectivement inclus, projet par projet](FICHIERS.md).
+
+Chaque dossier contient une fiche de démarrage et un manifeste des sources. Les fichiers externes sont récupérés depuis les auteurs dans `materials/`. Les fichiers redistribuables dans `data/` et `code/` portent leur licence et leur provenance.
 
 Depuis la racine : `python tools/fetch_project.py --list` ou `python tools/fetch_project.py 12 --with-code`. `--include-optional` ajoute les compléments.
 

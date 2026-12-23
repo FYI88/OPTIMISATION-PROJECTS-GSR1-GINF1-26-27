@@ -10,7 +10,7 @@ Répertoire de rapports étudiants, d’énoncés et de ressources pour le modul
 
 ## Démarrer un projet
 
-Les **[13 dossiers de travail](projects/README.md)** regroupent les consignes, les sources originales, les jeux de données disponibles, les liens de code et un manifeste JSON lisible par les agents. Deux jeux de fichiers redistribuables sont déjà inclus : les [données UCI de Messien](projects/02-messien-classification-floue/data/) et les [configurations ETH](projects/13-eth-collecte-robots/data/).
+Les **[13 dossiers de travail](projects/README.md)** regroupent les consignes, les sources originales, les jeux de données disponibles, les liens de code et un manifeste JSON lisible par les agents. Les [codes et documents redistribués](projects/FICHIERS.md) sont présents dans les dossiers `code/` et inclus dans le ZIP standard de GitHub. Les jeux de données déjà inclus : les [données UCI de Messien](projects/02-messien-classification-floue/data/) et les [configurations ETH](projects/13-eth-collecte-robots/data/).
 
 ```bash
 git clone https://github.com/FYI88/OPTIMISATION-PROJECTS-GSR1-GINF1-26-27.git
@@ -19,7 +19,7 @@ python tools/fetch_project.py --list
 python tools/fetch_project.py 12 --with-code
 ```
 
-Remplacer `12` par le numéro choisi. Le script (Python 3.9+, sans paquet externe) télécharge directement les documents et fichiers publics dans `projects/<projet>/materials/`. Avec `--with-code`, il initialise uniquement les sous-modules utiles, si le dépôt a été cloné avec Git. Ajouter `--include-optional` pour les compléments. Les fichiers redistribuables sont inclus dans `data/` et les téléchargements restent ignorés par Git. Le script ne lance aucun code ou binaire téléchargé et n'extrait pas les archives. Dans un ZIP GitHub, récupérer les dépôts de code via les liens de chaque fiche ou cloner avec Git.
+Remplacer `12` par le numéro choisi. Le script (Python 3.9+, sans paquet externe) télécharge directement les documents et fichiers publics dans `projects/<projet>/materials/`. Avec `--with-code`, il initialise uniquement les sous-modules utiles, si le dépôt a été cloné avec Git. Ajouter `--include-optional` pour les compléments. Les fichiers redistribuables sont inclus dans `data/` et `code/` et les téléchargements restent ignorés par Git. Le script ne lance aucun code ou binaire téléchargé et n'extrait pas les archives. Dans un ZIP GitHub, les copies autorisées sont déjà présentes ; cloner avec Git pour obtenir les sous-modules complets.
 
 **Pour les agents :** lire [AGENTS.md](AGENTS.md) et le manifeste `sources.json` du projet. Toute donnée ou source originale manquante est signalée dans les fiches. Ne pas remplacer un document absent par une fausse source.
 
@@ -74,15 +74,15 @@ Remplacer `12` par le numéro choisi. Le script (Python 3.9+, sans paquet extern
 
 ## Codes et données
 
-Les liens ci-dessous donnent accès aux dépôts et fichiers d’origine. Dymos, TUMFTM et PDM4AR sont également référencés dans `resources/` comme sous-modules Git, à une révision précise. Les bibliothèques de simulation et les benchmarks complémentaires ne sont pas les solutions des rapports AA222.
+Les [fichiers sources par projet](projects/FICHIERS.md) donnent accès aux copies de code directement consultables. Les liens ci-dessous donnent accès aux dépôts et fichiers d’origine. Dymos, TUMFTM et PDM4AR sont également référencés dans `resources/` comme sous-modules Git, à une révision précise. Les bibliothèques de simulation et les benchmarks complémentaires ne sont pas les solutions des rapports AA222.
 
 | Ressource | Contenu | Licence / statut |
 |---|---|---|
 | [AA222 Project 2](https://github.com/sisl/AA222Project2) | Starter Python / Julia et cas de test | Licence de redistribution non identifiée ; lien vers l’original |
-| [Dymos](https://github.com/OpenMDAO/dymos) · [exemple automobile](https://openmdao.github.io/dymos/examples/racecar/racecar.html) | Simulation d’un temps au tour et bibliothèque de commande optimale | Apache-2.0, sous réserve des notices des fichiers |
-| [TUMFTM](https://github.com/TUMFTM/global_racetrajectory_optimization) · [Berlin CSV](https://raw.githubusercontent.com/TUMFTM/global_racetrajectory_optimization/a9995e2f5407f22eb7fb9dceac2b71a35276bb41/inputs/tracks/berlin_2018.csv) | Optimisation de la trajectoire automobile et fichiers de circuits | LGPL-3.0, vérifier aussi les droits des données |
-| [OptoFoil](https://itlims-zsis.meil.pw.edu.pl/pomoce/OPTYM/2023/Projects/P2/OptoFoil.zip) | Archive pédagogique C++ et XFOIL | Redistribution de l’archive non vérifiée ; lien direct |
-| [ETH PDM4AR](https://github.com/PDM4AR/exercises) | Starter Python et scénarios | GPL-3.0, sous réserve des notices et des données |
+| [Dymos](https://github.com/OpenMDAO/dymos) · [exemple automobile](https://openmdao.github.io/dymos/examples/racecar/racecar.html) | Simulation d’un temps au tour et bibliothèque de commande optimale | Apache-2.0 ; [source automobile](projects/10-georgia-tech-temps-au-tour/code/dymos-racecar/) et [atmosphère](projects/11-georgia-tech-temps-de-montee/code/dymos-atmosphere/) incluses |
+| [TUMFTM](https://github.com/TUMFTM/global_racetrajectory_optimization) · [Berlin CSV](https://raw.githubusercontent.com/TUMFTM/global_racetrajectory_optimization/a9995e2f5407f22eb7fb9dceac2b71a35276bb41/inputs/tracks/berlin_2018.csv) | Optimisation de la trajectoire automobile et fichiers de circuits | LGPL-3.0 ; [code Python et paramètres](projects/10-georgia-tech-temps-au-tour/code/tum-racetrajectory/) inclus, données de circuit via l’original |
+| [OptoFoil](https://itlims-zsis.meil.pw.edu.pl/pomoce/OPTYM/2023/Projects/P2/OptoFoil.zip) | Archive pédagogique C++ et XFOIL | Redistribution de l’archive non vérifiée ; [code XFOIL distinct, GPL](projects/12-varsovie-profil-naca/code/xfoil-6.996/) inclus |
+| [ETH PDM4AR](https://github.com/PDM4AR/exercises) | Starter Python et scénarios | GPL-3.0 ; [énoncé et starter ex14](projects/13-eth-collecte-robots/code/pdm4ar-ex14/) inclus |
 | [Benchmark éolien](https://github.com/jaredthomas68/thomas2022-8-opt-algs-wflop) | Code, configurations, résultats de huit méthodes | Licence de redistribution non identifiée ; lien vers l’original |
 
 ### Récupérer les codes
@@ -111,5 +111,5 @@ Pour Varsovie, télécharger l’[archive OptoFoil](https://itlims-zsis.meil.pw.
 2. Reproduire le cas de référence et définir la fonction objectif, les variables et les contraintes.
 3. Comparer une amélioration à la méthode de référence en conservant les mêmes données et contraintes.
 
-Les documents, codes et données externes restent attribués à leurs auteurs et soumis à leurs propres conditions. Ce dépôt contient une compilation des références, des liens Git vers des sources externes et des fichiers de données dont la redistribution est autorisée avec attribution. Il ne republie pas les rapports universitaires sans licence vérifiée ni des solutions. L’accès public à une ressource ne garantit pas son droit de redistribution.
+Les documents, codes et données externes restent attribués à leurs auteurs et soumis à leurs propres conditions. Ce dépôt contient une compilation des références, des copies de code et de données autorisées avec attribution, ainsi que des liens Git vers les dépôts complets. Il ne republie pas les rapports universitaires sans licence vérifiée ni des solutions. L’accès public à une ressource ne garantit pas son droit de redistribution.
 

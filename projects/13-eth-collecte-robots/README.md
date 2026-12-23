@@ -4,6 +4,14 @@
 
 Collecte et dépôt avec contraintes de mouvement, capacité et absence de collisions.
 
+## Fichiers disponibles directement dans GitHub
+
+- [Énoncé Markdown original](code/pdm4ar-ex14/docs/14-multiagent_collection.md).
+- [Agent Python à compléter](code/pdm4ar-ex14/src/pdm4ar/exercises/ex14/agent.py).
+- [Simulateur, fonctions de score et cas de test](code/pdm4ar-ex14/src/pdm4ar/exercises_def/ex14/).
+- [Licence et provenance](code/pdm4ar-ex14/README-CATALOGUE.md) (GPL-3.0).
+- Utiliser le sous-module complet pour l’exécution avec les dépendances.
+
 ## Démarrer
 
 Depuis la racine du dépôt :

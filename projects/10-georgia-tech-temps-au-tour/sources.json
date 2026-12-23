@@ -69,5 +69,17 @@
       "label": "Circuits F1",
       "url": "https://github.com/bacinger/f1-circuits/tree/fda4a2f74728fa033c81ba8d3b628966a4a095d2"
     }
+  ],
+  "vendored": [
+    {
+      "path": "code/dymos-racecar",
+      "provenance": "code/dymos-racecar/UPSTREAM.json",
+      "license": "Apache-2.0"
+    },
+    {
+      "path": "code/tum-racetrajectory",
+      "provenance": "code/tum-racetrajectory/UPSTREAM.json",
+      "license": "LGPL-3.0"
+    }
   ]
 }

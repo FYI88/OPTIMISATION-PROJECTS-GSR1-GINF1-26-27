@@ -1,0 +1,183 @@
+{
+  "source": "https://github.com/TUMFTM/global_racetrajectory_optimization/tree/a9995e2f5407f22eb7fb9dceac2b71a35276bb41",
+  "revision": "a9995e2f5407f22eb7fb9dceac2b71a35276bb41",
+  "license": "LGPL-3.0",
+  "selection": "Sources Python du planificateur TUM et paramètres véhicule ; exemple complémentaire, pas le starter du devoir Georgia Tech. Les circuits et cartes de friction ne sont pas recopiés faute de vérification de leurs droits spécifiques. Télécharger le CSV Berlin via la fiche ou utiliser le dépôt complet à la révision citée. Les dépendances tierces ne sont pas incluses.",
+  "files": [
+    {
+      "path": "LICENSE",
+      "bytes": 7652,
+      "sha256": "e3a994d82e644b03a792a930f574002658412f62407f5fee083f2555c5f23118"
+    },
+    {
+      "path": "frictionmap/__init__.py",
+      "bytes": 23,
+      "sha256": "4bc4240727a54808b280ea971328d99327be5f9e554c540704678ad43d385776"
+    },
+    {
+      "path": "frictionmap/src/__init__.py",
+      "bytes": 132,
+      "sha256": "8e28a849dd7f02e2837e37bcb474fedf7b1628a24a632fb020defa6ac2cc7442"
+    },
+    {
+      "path": "frictionmap/src/plot_frictionmap_data.py",
+      "bytes": 6773,
+      "sha256": "2b6d0f314773dedfb6c24d7d0ffd2e9eb09502d5dac5e63cfce5c491a08f1e6f"
+    },
+    {
+      "path": "frictionmap/src/plot_frictionmap_grid.py",
+      "bytes": 4435,
+      "sha256": "32904b241995d5050a22425443bfd17276e00625b4b3487b3b6a7aa1854a541d"
+    },
+    {
+      "path": "frictionmap/src/reftrack_functions.py",
+      "bytes": 5261,
+      "sha256": "ac9aac817f1b7a3efb5fb2936b930967356a862be006f8e8f59fc743f0b9cd7f"
+    },
+    {
+      "path": "helper_funcs_glob/__init__.py",
+      "bytes": 29,
+      "sha256": "494d6f0a428340bab72c874808fd7afcd4e0380b07557b93f09bae1ea416eead"
+    },
+    {
+      "path": "helper_funcs_glob/src/__init__.py",
+      "bytes": 348,
+      "sha256": "47085547bff91b881405d282b778709f0fc1d924734b03045771aec83b1bdd31"
+    },
+    {
+      "path": "helper_funcs_glob/src/calc_min_bound_dists.py",
+      "bytes": 3109,
+      "sha256": "88c212052a5877dd593c93dd87e7db6bebe445991c3a65e2ab9af12e912bb4af"
+    },
+    {
+      "path": "helper_funcs_glob/src/check_traj.py",
+      "bytes": 7907,
+      "sha256": "1128110fb0389be52d9b2ed7f4095044c558a084684084ae466f0ec73edd3d5b"
+    },
+    {
+      "path": "helper_funcs_glob/src/export_traj_ltpl.py",
+      "bytes": 3701,
+      "sha256": "88ecf6339adca443619cd4e2b365fa76d0df01e95aee9d48f2241bc84bd2f1a2"
+    },
+    {
+      "path": "helper_funcs_glob/src/export_traj_race.py",
+      "bytes": 1531,
+      "sha256": "6b2c8abbc33ce10a11f0e0e23dc3ef7ee1456c83cc812ab95a9810862a429ab4"
+    },
+    {
+      "path": "helper_funcs_glob/src/import_track.py",
+      "bytes": 2705,
+      "sha256": "69947c3bc71ff4d585c88730c5fda9b7a3d92435676a84ed53105bd623c8cf98"
+    },
+    {
+      "path": "helper_funcs_glob/src/interp_track.py",
+      "bytes": 2222,
+      "sha256": "7613a9fc7911828ad9c8a30badf377c66d97fca3d749d69ae4385017028e36a6"
+    },
+    {
+      "path": "helper_funcs_glob/src/prep_track.py",
+      "bytes": 5280,
+      "sha256": "f8079725a6e671c959298fa6d94ec446e3614256d2913bc02434826ee7359909"
+    },
+    {
+      "path": "helper_funcs_glob/src/result_plots.py",
+      "bytes": 6337,
+      "sha256": "1da7b455b87c870d164b4e7aa3afc93417382a0aca4a70c9b79317164eba147d"
+    },
+    {
+      "path": "main_gen_frictionmap.py",
+      "bytes": 8956,
+      "sha256": "3b747ae6b2c836ca515dc7e9f36c7a6e3c14c7f991e531b7b3fa4c9215ca242c"
+    },
+    {
+      "path": "main_globaltraj.py",
+      "bytes": 34002,
+      "sha256": "fe650fa732c6598861ec59ec7cefcf772a77c327d64a53c24981ffdf72626595"
+    },
+    {
+      "path": "opt_mintime_traj/__init__.py",
+      "bytes": 67,
+      "sha256": "3cb4943dbc7c965363d327a147208f85e50722f8ba97be7a4bbdc604d0b86dfd"
+    },
+    {
+      "path": "opt_mintime_traj/powertrain_src/__init__.py",
+      "bytes": 43,
+      "sha256": "0e661f67d1dec501f60374466af16193b012079e72dc7e5cfcb5bf50a5546c13"
+    },
+    {
+      "path": "opt_mintime_traj/powertrain_src/src/Battery.py",
+      "bytes": 50346,
+      "sha256": "41993ae1441b28330563e35b656175544ce96771bd868024f1e34bab0e885502"
+    },
+    {
+      "path": "opt_mintime_traj/powertrain_src/src/EMachine.py",
+      "bytes": 11337,
+      "sha256": "7dbeae9e6074d5f634f8a6a35ad6c02b4db2ca83daf4774078e58d83748a5ae5"
+    },
+    {
+      "path": "opt_mintime_traj/powertrain_src/src/Inverter.py",
+      "bytes": 8255,
+      "sha256": "41dd99158de9c7cc5e7fb78c2882d952b54c1ed649baecbab5701154253afdaf"
+    },
+    {
+      "path": "opt_mintime_traj/powertrain_src/src/Radiators.py",
+      "bytes": 8551,
+      "sha256": "18b96f3c1a4fdf79267fb2b1f8b083736164b9d88578ae8b1a7680bc8cf21b7b"
+    },
+    {
+      "path": "opt_mintime_traj/powertrain_src/src/__init__.py",
+      "bytes": 208,
+      "sha256": "0633c6bcce662fcf1d757d38b8e3c5e50ce7549a294a7e0125e5b94a20aef2c2"
+    },
+    {
+      "path": "opt_mintime_traj/src/__init__.py",
+      "bytes": 338,
+      "sha256": "8b524425adc8f7f9d841964571c428b9773c1e809e1cbc107f181fb2743bdfd4"
+    },
+    {
+      "path": "opt_mintime_traj/src/approx_friction_map.py",
+      "bytes": 8695,
+      "sha256": "5c57e1416134cce95b168fbaa9738a8f107973170da5e1139b7bd3ca822275fa"
+    },
+    {
+      "path": "opt_mintime_traj/src/export_mintime_solution.py",
+      "bytes": 6218,
+      "sha256": "4b889f46ad9458561a195bb50e2199043478e6b1b0c18751d3032b0f19f38197"
+    },
+    {
+      "path": "opt_mintime_traj/src/extract_friction_coeffs.py",
+      "bytes": 6210,
+      "sha256": "92269ad0db5b58f1239d6d02bcdc6b45584b7baf6f10c9fa369607bd8427d279"
+    },
+    {
+      "path": "opt_mintime_traj/src/friction_map_interface.py",
+      "bytes": 4109,
+      "sha256": "1fb73df2d68c05ad8406dbe22805ac16f2e523f1539cbc8093169806e5c91d90"
+    },
+    {
+      "path": "opt_mintime_traj/src/friction_map_plot.py",
+      "bytes": 5531,
+      "sha256": "89a7292891535ad0eae651d4d0ca788ad05e086ce852318f683a44699aa0b53f"
+    },
+    {
+      "path": "opt_mintime_traj/src/opt_mintime.py",
+      "bytes": 49273,
+      "sha256": "86b0b5e8e7d8a375978a0c213c281a31cc73a58aa9260b1aee9b2b834180d3c4"
+    },
+    {
+      "path": "opt_mintime_traj/src/result_plots_mintime.py",
+      "bytes": 21566,
+      "sha256": "afe74491bb92f0b6550dd60bc53bef0b6c86cfbedeff7fda3dc6c492c2807edb"
+    },
+    {
+      "path": "params/racecar.ini",
+      "bytes": 18165,
+      "sha256": "c82cad84b44016c757260f9998a011997f919eb66c34bbe6bcf9d84d37552112"
+    },
+    {
+      "path": "requirements.txt",
+      "bytes": 177,
+      "sha256": "f09e1670365e752beb62ab89de0b92d97579ed62758293ec350ac7cec9bccdb0"
+    }
+  ]
+}

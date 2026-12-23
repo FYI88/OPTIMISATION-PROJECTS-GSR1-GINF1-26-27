@@ -1,0 +1,93 @@
+{
+  "source": "https://github.com/OpenMDAO/dymos/tree/daeee14c451694fc29f0f510457e2d5eac967efc",
+  "revision": "daeee14c451694fc29f0f510457e2d5eac967efc",
+  "license": "Apache-2.0",
+  "selection": "Exemple de course Dymos complet (fichiers Python de l’exemple, dont son test). Ce n’est pas le starter Georgia Tech ni l’étude de Wheeler. La bibliothèque Dymos/OpenMDAO et les solveurs doivent être installés séparément ; le test n’a pas été exécuté.",
+  "files": [
+    {
+      "path": "LICENSE",
+      "bytes": 10760,
+      "sha256": "abf15e49f69033f57de7951237070b171164d008ec14432afbc0e8019292c72d"
+    },
+    {
+      "path": "dymos/examples/racecar/Track.py",
+      "bytes": 1000,
+      "sha256": "3a8b78702f9465fc017c2b80a244a9a6a21694bb56656a5ab85357f829bdd640"
+    },
+    {
+      "path": "dymos/examples/racecar/__init__.py",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "dymos/examples/racecar/accelerationODE.py",
+      "bytes": 3577,
+      "sha256": "ae57823a9eaff65d0c73149ac3ff8ee0c5ea1d36b9bbbbdd3b9c64da0e927399"
+    },
+    {
+      "path": "dymos/examples/racecar/carODE.py",
+      "bytes": 12989,
+      "sha256": "bd0acf7124c2e1de6419fb44060c31da401e1d51cc67ef6c10a37a5a53469788"
+    },
+    {
+      "path": "dymos/examples/racecar/combinedODE.py",
+      "bytes": 2984,
+      "sha256": "70dadf9c66b536a9a35b0c5662a7b5d73da2c3d8367678234064a63a79904e35"
+    },
+    {
+      "path": "dymos/examples/racecar/curvature.py",
+      "bytes": 1222,
+      "sha256": "fbfd8040b1925b9b7eaed7f5186dcc8d902dbb099a2b3fc65ed188678067a61f"
+    },
+    {
+      "path": "dymos/examples/racecar/linewidthhelper.py",
+      "bytes": 1110,
+      "sha256": "6284b19df9fd94dbd6ea3293308bfae4154e72e25001d9abc3cd7d9280f776e0"
+    },
+    {
+      "path": "dymos/examples/racecar/normalForceODE.py",
+      "bytes": 5039,
+      "sha256": "767d1a5cbd245926dc972a5486109b1d56bac2ea1fb590c337c9d0628d333f3b"
+    },
+    {
+      "path": "dymos/examples/racecar/spline.py",
+      "bytes": 7868,
+      "sha256": "bc54757111384352a76bc49e98d40cdf0c4d8aaece84d54ebe5d8fedd283761a"
+    },
+    {
+      "path": "dymos/examples/racecar/test/__init__.py",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "dymos/examples/racecar/test/test_racecar.py",
+      "bytes": 10525,
+      "sha256": "081c7a16ca7402fd1d2e4f81e32d94ccbf0f1c7194b3600e77ad21b27229e3d4"
+    },
+    {
+      "path": "dymos/examples/racecar/timeAdder.py",
+      "bytes": 1060,
+      "sha256": "81fddc409571915f705fe8613eb545d25f8e88ebf4b2baf55c2d4def25bf70be"
+    },
+    {
+      "path": "dymos/examples/racecar/timeODE.py",
+      "bytes": 4726,
+      "sha256": "0812b5d47b60738427cebe2c42d2b9e7420176c725386abfb6c66b08ac5ec347"
+    },
+    {
+      "path": "dymos/examples/racecar/tireConstraintODE.py",
+      "bytes": 8124,
+      "sha256": "73881ac4e0a64feb6b5215e9c01db753e572e791d154ce9775ea204047b055f7"
+    },
+    {
+      "path": "dymos/examples/racecar/tireODE.py",
+      "bytes": 7944,
+      "sha256": "41130bc63a6acb0b7ed13e7a5ee8676d195dc464ad0e04eaf056c24551361f5a"
+    },
+    {
+      "path": "dymos/examples/racecar/tracks.py",
+      "bytes": 9063,
+      "sha256": "cc8ded341b9852e4e4128dc3b3ec4872743704903eba2785b94ed4941d6e62ee"
+    }
+  ]
+}

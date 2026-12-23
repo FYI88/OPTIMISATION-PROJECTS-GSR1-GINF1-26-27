@@ -1,0 +1,18 @@
+{
+  "source": "https://github.com/OpenMDAO/dymos/tree/daeee14c451694fc29f0f510457e2d5eac967efc",
+  "revision": "daeee14c451694fc29f0f510457e2d5eac967efc",
+  "license": "Apache-2.0",
+  "selection": "Composant atmosphérique autorisé comme complément dans le devoir ; ne pas utiliser Dymos comme solveur si les consignes l’interdisent. Dépendances NumPy et OpenMDAO. Le tableau est issu du modèle d’atmosphère standard, comme indiqué dans le fichier original.",
+  "files": [
+    {
+      "path": "LICENSE",
+      "bytes": 10760,
+      "sha256": "abf15e49f69033f57de7951237070b171164d008ec14432afbc0e8019292c72d"
+    },
+    {
+      "path": "dymos/models/atmosphere/atmos_1976.py",
+      "bytes": 159830,
+      "sha256": "f73fdbc8715d40da1ca2aa1eda279158c479d2642716b37d1889dd1041ecc2ea"
+    }
+  ]
+}

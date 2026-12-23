@@ -1,0 +1,138 @@
+{
+  "source": "https://github.com/PDM4AR/exercises/tree/eeee5d3d266067d7ebb5df888add24fba814fe63",
+  "revision": "eeee5d3d266067d7ebb5df888add24fba814fe63",
+  "license": "GPL-3.0",
+  "selection": "Énoncé Markdown original, illustrations locales, agent à compléter, simulateur, fonctions de score, quatre configurations publiques et métadonnées de dépendances du cours. Les images distantes restent des liens originaux. Utiliser le dépôt complet en sous-module pour lancer l’exercice avec son harness ; ce dossier ne contient pas les autres exercices ni les tests privés.",
+  "files": [
+    {
+      "path": "LICENSE",
+      "bytes": 35149,
+      "sha256": "3972dc9744f6499f0f9b2dbf76696f2ae7ad8af9b23dde66d6af86c9dfb36986"
+    },
+    {
+      "path": "docs/14-multiagent_collection.md",
+      "bytes": 20725,
+      "sha256": "44778991e6f97a9c5aedde6d1608cfd70f7918bbe70e379cdd7d5689817ceb49"
+    },
+    {
+      "path": "docs/img/data_nodes_report.png",
+      "bytes": 6215,
+      "sha256": "43d47e653ae577288fd1f6d176e0a5899be791dd35609fae88b499e5dcce75a1"
+    },
+    {
+      "path": "docs/img/ex14_freespace.png",
+      "bytes": 343649,
+      "sha256": "58991bf6c17152a2c1b4a0ef3f6feb426bb7bde2ac846acac9b3b6131be04272"
+    },
+    {
+      "path": "docs/img/ex14_single.png",
+      "bytes": 164847,
+      "sha256": "749f87e4fe794f85ca2f9c978433cefedd348b64a9f90dc96a09705f4cd6c9cb"
+    },
+    {
+      "path": "docs/img/ex14_warehouse_example.png",
+      "bytes": 237771,
+      "sha256": "335094255ba0b6124a0be9c2de631d52a8012f6a1e6ea14ba1fcf9639b8a7e6b"
+    },
+    {
+      "path": "pyproject.toml",
+      "bytes": 1706,
+      "sha256": "2bdefabaa28273d4b31f8a0a29e38c8f692ea7908a1508363db5bfcdfdf2d37c"
+    },
+    {
+      "path": "src/pdm4ar/exercises/ex14/__init__.py",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "src/pdm4ar/exercises/ex14/agent.py",
+      "bytes": 3177,
+      "sha256": "83fed7cf69e5aab8006f21bcd4a102c636f5fecefc9b032448f75967a525de9e"
+    },
+    {
+      "path": "src/pdm4ar/exercises_def/ex14/__init__.py",
+      "bytes": 20,
+      "sha256": "0287f09d0a131cfe4e1306f34c5f1811cd2ffc7b39b7d0c4c643218efa00d8a4"
+    },
+    {
+      "path": "src/pdm4ar/exercises_def/ex14/ex14.py",
+      "bytes": 2924,
+      "sha256": "092bb6ccf901b7c0fc2b747815a07f616909570c2233c1d04c1c46d1af496b4c"
+    },
+    {
+      "path": "src/pdm4ar/exercises_def/ex14/scoring/__init__.py",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "src/pdm4ar/exercises_def/ex14/scoring/perf_metrics.py",
+      "bytes": 6928,
+      "sha256": "e5bf2f93027d710128f2361137e44a3f22d5c7b3f618bd444455c51718eb0c4c"
+    },
+    {
+      "path": "src/pdm4ar/exercises_def/ex14/simulation/__init__.py",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "src/pdm4ar/exercises_def/ex14/simulation/agent_process.py",
+      "bytes": 5748,
+      "sha256": "b4f209b0e2c03208fd16dc6c6fa1faa229f55772586acc89180a702166282c14"
+    },
+    {
+      "path": "src/pdm4ar/exercises_def/ex14/simulation/animation.py",
+      "bytes": 10359,
+      "sha256": "4fd48ba5ef36748faa5f49b5e1e2b19c1f2876e01614dfc5202139a7a0bce819"
+    },
+    {
+      "path": "src/pdm4ar/exercises_def/ex14/simulation/goal_values.py",
+      "bytes": 2057,
+      "sha256": "951762e0caa22194b3b46fba0f6dd42fb252c02692ee6f413c858efd35f96727"
+    },
+    {
+      "path": "src/pdm4ar/exercises_def/ex14/simulation/restricted_loads.py",
+      "bytes": 1001,
+      "sha256": "0eb6e73cb7c165c1b89f4fa729f1a7ef2a9f5229bb48c8ec2a61e860f48c4713"
+    },
+    {
+      "path": "src/pdm4ar/exercises_def/ex14/simulation/simulator.py",
+      "bytes": 7285,
+      "sha256": "f72d26f8950917c3e75d1b9f72aacdff8ddd633e46aa53b3f12eaf9a39e5a22c"
+    },
+    {
+      "path": "src/pdm4ar/exercises_def/ex14/test_cases/__init__.py",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "src/pdm4ar/exercises_def/ex14/test_cases/config_0.yaml",
+      "bytes": 1556,
+      "sha256": "bbd53ec2d6e50e32a1451aa72b803f80ef9ce575af9db4f98675883425e2c5be"
+    },
+    {
+      "path": "src/pdm4ar/exercises_def/ex14/test_cases/config_1.yaml",
+      "bytes": 1243,
+      "sha256": "3fd8aefd44c11bd1ae65de12d760959732a28ba5bc8089593bb01d0faf3da85f"
+    },
+    {
+      "path": "src/pdm4ar/exercises_def/ex14/test_cases/config_2.yaml",
+      "bytes": 1808,
+      "sha256": "76173610cee0987741080d3bf26dea6e65d753162623d48109fb622c635ca61f"
+    },
+    {
+      "path": "src/pdm4ar/exercises_def/ex14/test_cases/config_3.yaml",
+      "bytes": 4739,
+      "sha256": "7079a77dd0b88ce4e7f658bf9d0ba011442d530abbb0257afe2dcd8e34945368"
+    },
+    {
+      "path": "src/pdm4ar/exercises_def/ex14/test_cases/random_config.py",
+      "bytes": 14053,
+      "sha256": "a9df2a38c0edac00d2b188e13f10ff8e15d39c4969b80f04b92ec0701c3f7055"
+    },
+    {
+      "path": "src/pdm4ar/exercises_def/ex14/test_cases/utils_config.py",
+      "bytes": 4686,
+      "sha256": "987b8795052ef4b964c35c7d99e8ae915e56a33c2efeff85f47d640d0c5e46cf"
+    }
+  ]
+}
