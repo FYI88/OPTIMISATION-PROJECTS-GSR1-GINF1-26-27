@@ -1,0 +1,4 @@
+# Fichiers récupérés auprès des auteurs : ne pas les publier par défaut.
+projects/*/materials/
+__pycache__/
+*.pyc

@@ -1,0 +1,28 @@
+{
+  "id": "04",
+  "slug": "04-wang-transport-cooperatif",
+  "title": "Wang : Transport coopératif par robots",
+  "priority": true,
+  "type": "Rapport",
+  "summary": "Commande prédictive et programmation quadratique pour déplacer une charge en groupe.",
+  "files": [
+    {
+      "filename": "rapport-original.pdf",
+      "url": "https://aa222.stanford.edu/wp-content/uploads/2019/04/wang.pdf",
+      "kind": "pdf",
+      "label": "Rapport original AA222",
+      "checked_utc": "2026-12-23",
+      "observed_bytes": 522865,
+      "observed_sha256": "68e15723222689d15a7119f07b8e82bbd8dc7629757067de26c99aefc5b3b7ae",
+      "role": "source ou ressource principale"
+    }
+  ],
+  "submodules": [],
+  "notes": "Simulations MATLAB/CVX pour le transport civil d’une charge. Scripts exacts et vidéos citées non identifiés en téléchargement public.",
+  "links": [
+    {
+      "label": "CVX (outil complémentaire)",
+      "url": "https://cvxr.com/cvx/"
+    }
+  ]
+}

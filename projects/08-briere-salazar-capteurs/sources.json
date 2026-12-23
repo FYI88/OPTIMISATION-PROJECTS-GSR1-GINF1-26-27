@@ -1,0 +1,28 @@
+{
+  "id": "08",
+  "slug": "08-briere-salazar-capteurs",
+  "title": "Briere et Salazar : Réseau de capteurs sismiques",
+  "priority": true,
+  "type": "Rapport",
+  "summary": "Placement de capteurs d’étude de faille ; ne constitue pas une prédiction validée des séismes.",
+  "files": [
+    {
+      "filename": "rapport-original.pdf",
+      "url": "https://web.stanford.edu/class/aa222/cgi-bin/wordpress/wp-content/uploads/2019/04/briere_salazar.pdf",
+      "kind": "pdf",
+      "label": "Rapport original AA222",
+      "checked_utc": "2026-12-23",
+      "observed_bytes": 1349211,
+      "observed_sha256": "81380b63afc9f03a4c1bfdd5074d173538dac750a4cc0089411d55e1f910878c",
+      "role": "source ou ressource principale"
+    }
+  ],
+  "submodules": [],
+  "notes": "Code et données exactes non identifiés. Placement de capteurs : ne pas présenter l’étude comme une prédiction validée des séismes.",
+  "links": [
+    {
+      "label": "Autre URL Stanford",
+      "url": "https://aa222.stanford.edu/wp-content/uploads/2019/04/briere_salazar.pdf"
+    }
+  ]
+}

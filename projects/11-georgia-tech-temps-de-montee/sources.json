@@ -1,0 +1,44 @@
+{
+  "id": "11",
+  "slug": "11-georgia-tech-temps-de-montee",
+  "title": "2025 : Temps minimal de montée",
+  "priority": false,
+  "type": "Énoncé",
+  "summary": "Projet de commande optimale d’un avion.",
+  "files": [
+    {
+      "filename": "enonce-original.html",
+      "url": "https://smdogroup.github.io/ae6310/jupyter/2025_project/Class_Project_Description.html",
+      "kind": "html",
+      "label": "Énoncé, tableaux et paramètres",
+      "marker": "Minimum time to climb",
+      "checked_utc": "2026-12-23",
+      "observed_bytes": 35190,
+      "observed_sha256": "4ac9dab673282521c44583c8b51232f8383477f5adf540f42c462a914f5d0101",
+      "role": "source ou ressource principale"
+    },
+    {
+      "filename": "atmos_1976.py",
+      "url": "https://raw.githubusercontent.com/OpenMDAO/dymos/daeee14c451694fc29f0f510457e2d5eac967efc/dymos/models/atmosphere/atmos_1976.py",
+      "kind": "text",
+      "label": "Composant atmosphérique proposé dans l’énoncé",
+      "checked_utc": "2026-12-23",
+      "observed_bytes": 159830,
+      "observed_sha256": "f73fdbc8715d40da1ca2aa1eda279158c479d2642716b37d1889dd1041ecc2ea",
+      "sha256_pinned": "f73fdbc8715d40da1ca2aa1eda279158c479d2642716b37d1889dd1041ecc2ea",
+      "role": "source ou ressource principale"
+    }
+  ],
+  "submodules": [],
+  "notes": "Le sujet original contient les tables et conditions. L’énoncé impose un travail individuel et interdit le partage des solutions ainsi que Dymos comme solveur ; le composant atmosphérique est explicitement permis.",
+  "links": [
+    {
+      "label": "Consignes",
+      "url": "https://smdogroup.github.io/ae6310/jupyter/2025_project/Class_Project_Description.html#assignment"
+    },
+    {
+      "label": "Atmospheric Calculator",
+      "url": "https://www.digitaldutch.com/atmoscalc/"
+    }
+  ]
+}

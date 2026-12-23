@@ -1,0 +1,73 @@
+{
+  "id": "10",
+  "slug": "10-georgia-tech-temps-au-tour",
+  "title": "2026 : Temps minimal au tour automobile",
+  "priority": true,
+  "type": "Énoncé",
+  "summary": "Optimisation simultanée de la trajectoire et des commandes sous contraintes physiques.",
+  "files": [
+    {
+      "filename": "enonce-original.html",
+      "url": "https://smdogroup.github.io/ae6310/jupyter/2026_project/race_car_problem.html",
+      "kind": "html",
+      "label": "Énoncé original et paramètres",
+      "marker": "Race Car Minimum Lap Time",
+      "checked_utc": "2026-12-23",
+      "observed_bytes": 76392,
+      "observed_sha256": "28113ef1e862eadd1aee7a0601116bc2b56cf12e658c15cdb51248aac426cb65",
+      "role": "source ou ressource principale"
+    },
+    {
+      "filename": "berlin_2018.csv",
+      "url": "https://raw.githubusercontent.com/TUMFTM/global_racetrajectory_optimization/a9995e2f5407f22eb7fb9dceac2b71a35276bb41/inputs/tracks/berlin_2018.csv",
+      "kind": "csv",
+      "label": "Circuit Berlin, version fixée",
+      "checked_utc": "2026-12-23",
+      "observed_bytes": 66339,
+      "observed_sha256": "a680e8e94cde7c3e91abaf2b1613c45a9d490e798d8b171dc80619c56a35c5c2",
+      "sha256_pinned": "a680e8e94cde7c3e91abaf2b1613c45a9d490e798d8b171dc80619c56a35c5c2",
+      "role": "source ou ressource principale"
+    },
+    {
+      "filename": "f1-circuits.zip",
+      "url": "https://codeload.github.com/bacinger/f1-circuits/zip/fda4a2f74728fa033c81ba8d3b628966a4a095d2",
+      "kind": "zip",
+      "label": "Base des circuits du second tracé",
+      "checked_utc": "2026-12-23",
+      "observed_bytes": 101278,
+      "observed_sha256": "136aa3419ffb10e5ed502835b653657ac9c3abb819a15eef132b3ab697d07181",
+      "role": "source ou ressource principale"
+    },
+    {
+      "filename": "exemple-dymos.html",
+      "url": "https://openmdao.github.io/dymos/examples/racecar/racecar.html",
+      "kind": "html",
+      "label": "Exemple Dymos",
+      "marker": "Race Car",
+      "optional": true,
+      "checked_utc": "2026-12-23",
+      "observed_bytes": 148883,
+      "observed_sha256": "aafa59ee792d43c5d3b1392586e37a55ab12d36f4db828e4ebc9121b75098a05",
+      "role": "complément"
+    }
+  ],
+  "submodules": [
+    "resources/dymos",
+    "resources/racetrajectory"
+  ],
+  "notes": "Le devoir demande Berlin plus un second circuit et le traitement des courbures. Dymos est un exemple ovale, pas la solution du devoir. Le starter Amigo et le script de préparation annoncés ne sont pas identifiés publiquement.",
+  "links": [
+    {
+      "label": "Partie Assignment",
+      "url": "https://smdogroup.github.io/ae6310/jupyter/2026_project/race_car_problem.html#assignment"
+    },
+    {
+      "label": "Amigo",
+      "url": "https://smdogroup.github.io/amigo/"
+    },
+    {
+      "label": "Circuits F1",
+      "url": "https://github.com/bacinger/f1-circuits/tree/fda4a2f74728fa033c81ba8d3b628966a4a095d2"
+    }
+  ]
+}

@@ -1,0 +1,28 @@
+{
+  "id": "09",
+  "slug": "09-aa222-comparaison-optimiseurs",
+  "title": "AA222 Project 2 : Comparaison d’optimiseurs",
+  "priority": false,
+  "type": "Énoncé + code",
+  "summary": "Algorithmes sous contraintes ; cas de test Python et Julia.",
+  "files": [
+    {
+      "filename": "starter-AA222Project2.zip",
+      "url": "https://codeload.github.com/sisl/AA222Project2/zip/b117b905e2c51f10b0d015d0953624c6e07af39e",
+      "kind": "zip",
+      "label": "Code de départ original Python/Julia et cas de test",
+      "checked_utc": "2026-12-23",
+      "observed_bytes": 14075,
+      "observed_sha256": "fd531ea9abacdbe8c73a6cb9df4fcc9087be14846bd539b9bf4d72ceabb433c4",
+      "role": "source ou ressource principale"
+    }
+  ],
+  "submodules": [],
+  "notes": "Consignes et code dans le dépôt original. Licence de redistribution non identifiée ; télécharger directement auprès de l’éditeur.",
+  "links": [
+    {
+      "label": "README et starter officiels",
+      "url": "https://github.com/sisl/AA222Project2/tree/b117b905e2c51f10b0d015d0953624c6e07af39e"
+    }
+  ]
+}

@@ -1,0 +1,38 @@
+{
+  "id": "02",
+  "slug": "02-messien-classification-floue",
+  "title": "Messien : Classification floue",
+  "priority": true,
+  "type": "Rapport",
+  "summary": "Optimisation de règles et paramètres par algorithme génétique.",
+  "files": [
+    {
+      "filename": "rapport-original.pdf",
+      "url": "https://aa222.stanford.edu/wp-content/uploads/2019/04/messien.pdf",
+      "kind": "pdf",
+      "label": "Rapport original AA222",
+      "checked_utc": "2026-12-23",
+      "observed_bytes": 141198,
+      "observed_sha256": "a403d502f127e9b4cc1ff8b5f01390a8c285a5c6bd9351207eaea050b7a21dad",
+      "role": "source ou ressource principale"
+    },
+    {
+      "filename": "wisconsin-original.zip",
+      "url": "https://archive.ics.uci.edu/static/public/15/breast+cancer+wisconsin+original.zip",
+      "kind": "zip",
+      "label": "Données UCI Original",
+      "checked_utc": "2026-12-23",
+      "observed_bytes": 86541,
+      "observed_sha256": "3f91e49bceb30c0de8ea988344357236f26ed8bd536415ac594226015b6fd84d",
+      "role": "source ou ressource principale"
+    }
+  ],
+  "submodules": [],
+  "notes": "Base UCI originale : 699 lignes, neuf variables ; le rapport écarte 16 observations manquantes. Code MATLAB original non identifié. Résultats d’apprentissage à distinguer d’un test indépendant. Usage éducatif, pas un outil de diagnostic. Le fichier de données sous licence CC BY 4.0 est inclus dans data/. Voir l’attribution et le DOI.",
+  "links": [
+    {
+      "label": "UCI WBCD : documentation et licence",
+      "url": "https://archive.ics.uci.edu/dataset/15/breast%2Bcancer%2Bwisconsin%2Boriginal"
+    }
+  ]
+}

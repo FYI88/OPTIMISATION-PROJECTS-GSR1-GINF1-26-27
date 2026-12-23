@@ -1,0 +1,23 @@
+{
+  "id": "03",
+  "slug": "03-wheeler-suivi-automobile",
+  "title": "Wheeler : Suivi de trajectoire automobile",
+  "priority": true,
+  "type": "Rapport",
+  "summary": "LQR, MPC et commande à gains programmés ; suivi d’une trajectoire donnée, pas minimisation du temps au tour.",
+  "files": [
+    {
+      "filename": "rapport-original.pdf",
+      "url": "https://timallanwheeler.com/data/writeups/AA222_final_wheeler.pdf",
+      "kind": "pdf",
+      "label": "Rapport original AA222",
+      "checked_utc": "2026-12-23",
+      "observed_bytes": 366300,
+      "observed_sha256": "b29c8df539f8bf62a824b0ac4d4095cb173667494211897d745bf6ed0a27609d",
+      "role": "source ou ressource principale"
+    }
+  ],
+  "submodules": [],
+  "notes": "Suivi d’une trajectoire imposée, pas minimisation du temps au tour. Code et fichiers exacts non identifiés.",
+  "links": []
+}

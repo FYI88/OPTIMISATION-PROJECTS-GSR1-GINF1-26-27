@@ -1,0 +1,23 @@
+{
+  "id": "01",
+  "slug": "01-cox-retards-aeroportuaires",
+  "title": "Cox : Retards aéroportuaires",
+  "priority": true,
+  "type": "Rapport",
+  "summary": "Planification des vols sous incertitude de capacité ; programmation entière stochastique.",
+  "files": [
+    {
+      "filename": "rapport-original.pdf",
+      "url": "https://aa222.stanford.edu/wp-content/uploads/2019/04/cox.pdf",
+      "kind": "pdf",
+      "label": "Rapport original AA222",
+      "checked_utc": "2026-12-23",
+      "observed_bytes": 294563,
+      "observed_sha256": "eb106a32bc5f9aad64c9c904da603229caf1e6dccb529a3d5992940d09d5e09c",
+      "role": "source ou ressource principale"
+    }
+  ],
+  "submodules": [],
+  "notes": "Code et données exactes non identifiés. Reconstituer les scénarios du rapport, en documentant toute hypothèse ajoutée.",
+  "links": []
+}

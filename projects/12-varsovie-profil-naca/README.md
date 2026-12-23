@@ -1,0 +1,35 @@
+# 12 · Projet 2 : Optimisation géométrique d’un profil NACA
+
+**Énoncé + code** · Prioritaire
+
+Gradient et pénalités : portance, traînée, moment et épaisseur. XFOIL produit les coefficients numériques ; pas de jeu de mesures fourni avec le projet.
+
+## Démarrer
+
+Depuis la racine du dépôt :
+
+```bash
+python tools/fetch_project.py 12 --with-code
+```
+
+Les fichiers sont enregistrés dans `materials/` avec un reçu de téléchargement et les empreintes SHA-256. Les compléments sont facultatifs (`--include-optional`). Les pages HTML restent des copies de lecture : ouvrir le lien original pour les figures ou les composants externes.
+
+## Documents, code et données
+
+| Fichier | Source | Rôle |
+|---|---|---|
+| `enonce-original.pdf` | [Énoncé original](https://itlims-zsis.meil.pw.edu.pl/pomoce/OPTYM/2023/Projects/P2/Project_No2.pdf) | Principal |
+| `OptoFoil.zip` | [Archive originale C++/XFOIL](https://itlims-zsis.meil.pw.edu.pl/pomoce/OPTYM/2023/Projects/P2/OptoFoil.zip) | Principal |
+
+## Liens complémentaires
+
+- [Dossier P2](https://itlims-zsis.meil.pw.edu.pl/pomoce/OPTYM/2023/Projects/P2/)
+- [Exercice 3](https://itlims-zsis.meil.pw.edu.pl/pomoce/OPTYM/2023/Projects/P2/Project_No2.pdf#page=4)
+
+## Ce qui est fourni et ce qui manque
+
+Archive originale : OptoFoil.cpp, Post.cmd et Xfoil.exe. Vérifier les logiciels avant exécution ; le téléchargeur ne lance ni n’extrait les exécutables. Coefficients générés par XFOIL, pas de mesures fournies.
+
+Aucune solution n'est fournie par ce dossier. Lire les sources avant toute nouvelle implémentation, citer les auteurs et maintenir les matériaux externes hors des commits. Les fichiers locaux ne prouvent pas que les modèles ont été reproduits.
+
+[Manifeste exploitable par les agents](sources.json) · [Retour aux projets](../README.md)

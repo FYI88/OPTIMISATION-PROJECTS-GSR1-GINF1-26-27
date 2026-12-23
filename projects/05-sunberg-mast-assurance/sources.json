@@ -1,0 +1,23 @@
+{
+  "id": "05",
+  "slug": "05-sunberg-mast-assurance",
+  "title": "Sunberg et Mast : Régimes Medicare Advantage",
+  "priority": true,
+  "type": "Rapport",
+  "summary": "Programmation dynamique pour la conception de régimes d’assurance.",
+  "files": [
+    {
+      "filename": "rapport-original.pdf",
+      "url": "https://aa222.stanford.edu/wp-content/uploads/2019/04/sunberg.pdf",
+      "kind": "pdf",
+      "label": "Rapport original AA222",
+      "checked_utc": "2026-12-23",
+      "observed_bytes": 298701,
+      "observed_sha256": "fe8330cbd1b8aa22d53eb514786cada915f8ece32a715f8a93ba32ea621e44a3",
+      "role": "source ou ressource principale"
+    }
+  ],
+  "submodules": [],
+  "notes": "Code et données exactes non identifiés. Vérifier les paramètres de la programmation dynamique avant de reconstituer un cas.",
+  "links": []
+}

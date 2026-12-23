@@ -1,0 +1,43 @@
+{
+  "id": "06",
+  "slug": "06-west-parc-eolien",
+  "title": "West : Implantation de parc éolien",
+  "priority": true,
+  "type": "Rapport",
+  "summary": "Maximiser la production sous contraintes d’espacement ; pattern search et recuit simulé.",
+  "files": [
+    {
+      "filename": "rapport-original.pdf",
+      "url": "https://aa222.stanford.edu/wp-content/uploads/2019/04/JRWEST_AA222_final_report.pdf",
+      "kind": "pdf",
+      "label": "Rapport original AA222",
+      "checked_utc": "2026-12-23",
+      "observed_bytes": 805214,
+      "observed_sha256": "ffb79a5e804a0cad31696f620ef40612c9baf0bab4e6732377038ef2958bfb34",
+      "role": "source ou ressource principale"
+    },
+    {
+      "filename": "benchmark-independant.zip",
+      "url": "https://codeload.github.com/jaredthomas68/thomas2022-8-opt-algs-wflop/zip/41d7290b8cc9bf3d90b25d844312f4790037806d",
+      "kind": "zip",
+      "label": "Benchmark indépendant (code et résultats)",
+      "optional": true,
+      "checked_utc": "2026-12-23",
+      "observed_bytes": 256332,
+      "observed_sha256": "c26475c94fb46d0f658f636eec4a453e686cf44c4460caf52008a4913dc07d9d",
+      "role": "complément"
+    }
+  ],
+  "submodules": [],
+  "notes": "Code MATLAB dans l’annexe du rapport ; coordonnées finales exactes non identifiées. Le benchmark indépendant compare huit méthodes sur une autre instance, pas la reproduction de West.",
+  "links": [
+    {
+      "label": "Benchmark indépendant",
+      "url": "https://github.com/jaredthomas68/thomas2022-8-opt-algs-wflop/tree/41d7290b8cc9bf3d90b25d844312f4790037806d"
+    },
+    {
+      "label": "FLOWFarm (complément)",
+      "url": "https://flow.byu.edu/FLOWFarm.jl/Tutorial/"
+    }
+  ]
+}

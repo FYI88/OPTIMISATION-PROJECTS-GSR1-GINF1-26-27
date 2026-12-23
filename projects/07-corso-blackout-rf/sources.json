@@ -1,0 +1,23 @@
+{
+  "id": "07",
+  "slug": "07-corso-blackout-rf",
+  "title": "Corso : Modélisation du blackout RF",
+  "priority": true,
+  "type": "Rapport",
+  "summary": "Optimisation d’un critère électrostatique ; pas une mesure directe de la réception radio.",
+  "files": [
+    {
+      "filename": "rapport-original.pdf",
+      "url": "https://aa222.stanford.edu/wp-content/uploads/2019/04/Corso_AA222_FinalReport.pdf",
+      "kind": "pdf",
+      "label": "Rapport original AA222",
+      "checked_utc": "2026-12-23",
+      "observed_bytes": 364672,
+      "observed_sha256": "e815bd14395951f9dd6e890e70abb9ffc0fc2cdee6d393b0db06157b92e97fdf",
+      "role": "source ou ressource principale"
+    }
+  ],
+  "submodules": [],
+  "notes": "Critère électrostatique, pas une validation de réception radio. Code et données exactes non identifiés.",
+  "links": []
+}
