@@ -1,133 +1,91 @@
 # Projets d’optimisation
 
-**GSR1 & GINF1** · 23 décembre 2026
+**ENSA Tanger · GSR1 & GINF1 · 2026–2027**
 
-Répertoire par établissement et groupe de recherche.
+[![PDF](https://img.shields.io/badge/Catalogue-PDF-6F42C1?style=flat-square&logo=adobeacrobatreader&logoColor=white)](Projets-optimisation-selection.pdf) ![Projets](https://img.shields.io/badge/Projets-13-24292f?style=flat-square) ![Prioritaires](https://img.shields.io/badge/Prioritaires-12-eab308?style=flat-square) ![Classes](https://img.shields.io/badge/GSR1%20%26%20GINF1-2026--2027-2563eb?style=flat-square) [![GitHub](https://img.shields.io/badge/FYI88-GitHub-6F42C1?style=flat-square&logo=github&logoColor=white)](https://github.com/FYI88)
 
-**Compilation : [Chetaine Younes (FYI88)](https://github.com/FYI88)**
+Répertoire de rapports étudiants, d’énoncés et de ressources pour le module d’optimisation. Les **12 sujets prioritaires** sont marqués en jaune dans le PDF. Les huit rapports AA222 sont des études réalisées par des étudiants, pas des énoncés de cours.
 
-[Télécharger le PDF](Projets-optimisation-selection.pdf)
+> **[Consulter le PDF](Projets-optimisation-selection.pdf)** · Compilation : [Chetaine Younes](https://github.com/FYI88) · 23 décembre 2026
 
-**Périmètre :** rapports étudiants et énoncés de projets d’optimisation, avec les ressources associées lorsqu’elles sont disponibles.
+## Sommaire
 
-**Sélection :** les sujets prioritaires sont signalés par la mention **Prioritaire**. Les huit rapports AA222 sont des travaux étudiants, distincts des énoncés de projets.
+- [Stanford University · AA222](#stanford-university--aa222)
+- [Georgia Tech · SMDO Group / AE6310](#georgia-tech--smdo-group--ae6310)
+- [Warsaw University of Technology · OPTYM](#warsaw-university-of-technology--optym)
+- [ETH Zürich · PDM4AR](#eth-zürich--pdm4ar)
+- [Codes et données](#codes-et-données)
+- [Utilisation et attribution](#utilisation-et-attribution)
 
-13 projets et études, dont 12 prioritaires.
+## Catalogue
 
-## Stanford University : AA222
+**Légende :** 🟨 Prioritaire · non marqué : autre sujet retenu.
+
+### Stanford University · AA222
 
 [Archive AA222](https://aa222.stanford.edu/projects/past-final-projects/). Les rapports récents nécessitant un compte Stanford ne figurent pas dans cette sélection.
 
-### Cox : Retards aéroportuaires
+| N° | Projet | Type | Objectif / méthode | Ressources |
+|--:|---|---|---|---|
+| 01 | 🟨 **Cox : Retards aéroportuaires** | Rapport | Planification des vols sous incertitude de capacité ; programmation entière stochastique. | [Source](https://aa222.stanford.edu/wp-content/uploads/2019/04/cox.pdf) |
+| 02 | 🟨 **Messien : Classification floue** | Rapport | Optimisation de règles et paramètres par algorithme génétique. | [Source](https://aa222.stanford.edu/wp-content/uploads/2019/04/messien.pdf) |
+| 03 | 🟨 **Wheeler : Suivi de trajectoire automobile** | Rapport | LQR, MPC et commande à gains programmés ; suivi d’une trajectoire donnée, pas minimisation du temps au tour. | [Source](https://timallanwheeler.com/data/writeups/AA222_final_wheeler.pdf) |
+| 04 | 🟨 **Wang : Transport coopératif par robots** | Rapport | Commande prédictive et programmation quadratique pour déplacer une charge en groupe. | [Source](https://aa222.stanford.edu/wp-content/uploads/2019/04/wang.pdf) |
+| 05 | 🟨 **Sunberg et Mast : Régimes Medicare Advantage** | Rapport | Programmation dynamique pour la conception de régimes d’assurance. | [Source](https://aa222.stanford.edu/wp-content/uploads/2019/04/sunberg.pdf) |
+| 06 | 🟨 **West : Implantation de parc éolien** | Rapport | Maximiser la production sous contraintes d’espacement ; pattern search et recuit simulé. | [Source](https://aa222.stanford.edu/wp-content/uploads/2019/04/JRWEST_AA222_final_report.pdf) · [Benchmark indépendant](https://github.com/jaredthomas68/thomas2022-8-opt-algs-wflop) · [FLOWFarm](https://flow.byu.edu/FLOWFarm.jl/Tutorial/) |
+| 07 | 🟨 **Corso : Modélisation du blackout RF** | Rapport | Optimisation d’un critère électrostatique ; pas une mesure directe de la réception radio. | [Source](https://aa222.stanford.edu/wp-content/uploads/2019/04/Corso_AA222_FinalReport.pdf) |
+| 08 | 🟨 **Briere et Salazar : Réseau de capteurs sismiques** | Rapport | Placement de capteurs d’étude de faille ; ne constitue pas une prédiction validée des séismes. | [Source](https://aa222.stanford.edu/wp-content/uploads/2019/04/briere_salazar.pdf) |
+| 09 | 🟨 **AA222 Project 2 : Comparaison d’optimiseurs** | Énoncé + code | Algorithmes sous contraintes ; cas de test Python et Julia. | [Source](https://github.com/sisl/AA222Project2) |
 
-**Rapport** · **Prioritaire**
+### Georgia Tech · SMDO Group / AE6310
 
-Planification des vols sous incertitude de capacité ; programmation entière stochastique.
+| N° | Projet | Type | Objectif / méthode | Ressources |
+|--:|---|---|---|---|
+| 10 | 🟨 **2026 : Temps minimal au tour automobile** | Énoncé | Optimisation simultanée de la trajectoire et des commandes sous contraintes physiques. | [Source](https://smdogroup.github.io/ae6310/jupyter/2026_project/race_car_problem.html#assignment) · [Modèle Dymos](https://openmdao.github.io/dymos/examples/racecar/racecar.html) · [Circuit Berlin CSV](https://raw.githubusercontent.com/TUMFTM/global_racetrajectory_optimization/master/inputs/tracks/berlin_2018.csv) |
+| 11 | **2025 : Temps minimal de montée** | Énoncé | Projet de commande optimale d’un avion. | [Source](https://smdogroup.github.io/ae6310/jupyter/2025_project/Class_Project_Description.html) |
 
-[Source](https://aa222.stanford.edu/wp-content/uploads/2019/04/cox.pdf)
+### Warsaw University of Technology · OPTYM
 
-### Messien : Classification floue
+| N° | Projet | Type | Objectif / méthode | Ressources |
+|--:|---|---|---|---|
+| 12 | 🟨 **Projet 2 : Optimisation géométrique d’un profil NACA** | Énoncé + code | Gradient et pénalités : portance, traînée, moment et épaisseur. XFOIL produit les coefficients numériques ; pas de jeu de mesures fourni avec le projet. | [Source](https://itlims-zsis.meil.pw.edu.pl/pomoce/OPTYM/2023/Projects/P2/Project_No2.pdf) · [Exercice 3 : NACA 2412](https://itlims-zsis.meil.pw.edu.pl/pomoce/OPTYM/2023/Projects/P2/Project_No2.pdf#page=4) · [OptoFoil C++ / XFOIL](https://itlims-zsis.meil.pw.edu.pl/pomoce/OPTYM/2023/Projects/P2/OptoFoil.zip) · [Dossier P2](https://itlims-zsis.meil.pw.edu.pl/pomoce/OPTYM/2023/Projects/P2/) |
 
-**Rapport** · **Prioritaire**
+### ETH Zürich · PDM4AR
 
-Optimisation de règles et paramètres par algorithme génétique.
+| N° | Projet | Type | Objectif / méthode | Ressources |
+|--:|---|---|---|---|
+| 13 | 🟨 **Exercice 14 : Collecte multi-robots en entrepôt** | Énoncé + code | Collecte et dépôt avec contraintes de mouvement, capacité et absence de collisions. | [Source](https://pdm4ar.github.io/exercises/14-multiagent_collection.html) · [Starter Python](https://github.com/PDM4AR/exercises) · [Carte scénario 2](https://raw.githubusercontent.com/PDM4AR/exercises/master/src/pdm4ar/exercises_def/ex14/test_cases/config_2.yaml) · [Carte scénario 1](https://raw.githubusercontent.com/PDM4AR/exercises/master/src/pdm4ar/exercises_def/ex14/test_cases/config_1.yaml) |
 
-[Source](https://aa222.stanford.edu/wp-content/uploads/2019/04/messien.pdf)
+## Codes et données
 
-### Wheeler : Suivi de trajectoire automobile
+Les liens ci-dessous donnent accès aux dépôts et fichiers d’origine. Les bibliothèques de simulation et les benchmarks complémentaires ne sont pas les solutions des rapports AA222.
 
-**Rapport** · **Prioritaire**
+| Ressource | Contenu | Licence / statut |
+|---|---|---|
+| [AA222 Project 2](https://github.com/sisl/AA222Project2) | Starter Python / Julia et cas de test | Licence de redistribution non identifiée ; lien vers l’original |
+| [Dymos](https://github.com/OpenMDAO/dymos) · [exemple automobile](https://openmdao.github.io/dymos/examples/racecar/racecar.html) | Simulation d’un temps au tour et bibliothèque de commande optimale | Apache-2.0, sous réserve des notices des fichiers |
+| [TUMFTM](https://github.com/TUMFTM/global_racetrajectory_optimization) · [Berlin CSV](https://raw.githubusercontent.com/TUMFTM/global_racetrajectory_optimization/master/inputs/tracks/berlin_2018.csv) | Optimisation de la trajectoire automobile et fichiers de circuits | LGPL-3.0, vérifier aussi les droits des données |
+| [OptoFoil](https://itlims-zsis.meil.pw.edu.pl/pomoce/OPTYM/2023/Projects/P2/OptoFoil.zip) | Archive pédagogique C++ et XFOIL | Redistribution de l’archive non vérifiée ; lien direct |
+| [ETH PDM4AR](https://github.com/PDM4AR/exercises) | Starter Python et scénarios | GPL-3.0, sous réserve des notices et des données |
+| [Benchmark éolien](https://github.com/jaredthomas68/thomas2022-8-opt-algs-wflop) | Code, configurations, résultats de huit méthodes | Licence de redistribution non identifiée ; lien vers l’original |
 
-LQR, MPC et commande à gains programmés ; suivi d’une trajectoire donnée, pas minimisation du temps au tour.
+### Récupérer les codes
 
-[Source](https://timallanwheeler.com/data/writeups/AA222_final_wheeler.pdf)
+Les dépôts externes peuvent être consultés ou clonés séparément, en conservant les licences d’origine. Par exemple :
 
-### Wang : Transport coopératif par robots
+```bash
+git clone https://github.com/sisl/AA222Project2.git
+git clone https://github.com/OpenMDAO/dymos.git
+git clone https://github.com/TUMFTM/global_racetrajectory_optimization.git
+git clone https://github.com/PDM4AR/exercises.git
+```
 
-**Rapport** · **Prioritaire**
+Pour Varsovie, télécharger l’[archive OptoFoil](https://itlims-zsis.meil.pw.edu.pl/pomoce/OPTYM/2023/Projects/P2/OptoFoil.zip). Les données de PDM4AR et de Berlin sont également accessibles dans le tableau du catalogue. Les dépendances et instructions d’installation sont propres à chaque dépôt.
 
-Commande prédictive et programmation quadratique pour déplacer une charge en groupe.
+## Utilisation et attribution
 
-[Source](https://aa222.stanford.edu/wp-content/uploads/2019/04/wang.pdf)
+1. Choisir un projet et lire son rapport ou son énoncé original.
+2. Reproduire le cas de référence et définir la fonction objectif, les variables et les contraintes.
+3. Comparer une amélioration à la méthode de référence en conservant les mêmes données et contraintes.
 
-### Sunberg et Mast : Régimes Medicare Advantage
-
-**Rapport** · **Prioritaire**
-
-Programmation dynamique pour la conception de régimes d’assurance.
-
-[Source](https://aa222.stanford.edu/wp-content/uploads/2019/04/sunberg.pdf)
-
-### West : Implantation de parc éolien
-
-**Rapport** · **Prioritaire**
-
-Maximiser la production sous contraintes d’espacement ; pattern search et recuit simulé.
-
-[Source](https://aa222.stanford.edu/wp-content/uploads/2019/04/JRWEST_AA222_final_report.pdf) | [Benchmark indépendant](https://github.com/jaredthomas68/thomas2022-8-opt-algs-wflop) | [FLOWFarm](https://flow.byu.edu/FLOWFarm.jl/Tutorial/)
-
-### Corso : Modélisation du blackout RF
-
-**Rapport** · **Prioritaire**
-
-Optimisation d’un critère électrostatique ; pas une mesure directe de la réception radio.
-
-[Source](https://aa222.stanford.edu/wp-content/uploads/2019/04/Corso_AA222_FinalReport.pdf)
-
-### Briere et Salazar : Réseau de capteurs sismiques
-
-**Rapport** · **Prioritaire**
-
-Placement de capteurs d’étude de faille ; ne constitue pas une prédiction validée des séismes.
-
-[Source](https://aa222.stanford.edu/wp-content/uploads/2019/04/briere_salazar.pdf)
-
-### AA222 Project 2 : Comparaison d’optimiseurs
-
-**Énoncé + code** · **Prioritaire**
-
-Algorithmes sous contraintes ; cas de test Python et Julia.
-
-[Source](https://github.com/sisl/AA222Project2)
-
-## Georgia Tech : SMDO Group / AE6310
-
-### 2026 : Temps minimal au tour automobile
-
-**Énoncé** · **Prioritaire**
-
-Optimisation simultanée de la trajectoire et des commandes sous contraintes physiques.
-
-[Source](https://smdogroup.github.io/ae6310/jupyter/2026_project/race_car_problem.html#assignment) | [Modèle Dymos](https://openmdao.github.io/dymos/examples/racecar/racecar.html) | [Circuit Berlin CSV](https://raw.githubusercontent.com/TUMFTM/global_racetrajectory_optimization/master/inputs/tracks/berlin_2018.csv)
-
-### 2025 : Temps minimal de montée
-
-**Énoncé**
-
-Projet de commande optimale d’un avion.
-
-[Source](https://smdogroup.github.io/ae6310/jupyter/2025_project/Class_Project_Description.html)
-
-## Warsaw University of Technology : OPTYM
-
-### Projet 2 : Optimisation géométrique d’un profil NACA
-
-**Énoncé + code** · **Prioritaire**
-
-Gradient et pénalités : portance, traînée, moment et épaisseur. XFOIL produit les coefficients numériques ; pas de jeu de mesures fourni avec le projet.
-
-[Source](https://itlims-zsis.meil.pw.edu.pl/pomoce/OPTYM/2023/Projects/P2/Project_No2.pdf) | [Exercice 3 : NACA 2412](https://itlims-zsis.meil.pw.edu.pl/pomoce/OPTYM/2023/Projects/P2/Project_No2.pdf#page=4) | [OptoFoil C++ / XFOIL](https://itlims-zsis.meil.pw.edu.pl/pomoce/OPTYM/2023/Projects/P2/OptoFoil.zip) | [Dossier P2](https://itlims-zsis.meil.pw.edu.pl/pomoce/OPTYM/2023/Projects/P2/)
-
-## ETH Zürich : PDM4AR
-
-### Exercice 14 : Collecte multi-robots en entrepôt
-
-**Énoncé + code** · **Prioritaire**
-
-Collecte et dépôt avec contraintes de mouvement, capacité et absence de collisions.
-
-[Source](https://pdm4ar.github.io/exercises/14-multiagent_collection.html) | [Starter Python](https://github.com/PDM4AR/exercises) | [Carte scénario 2](https://raw.githubusercontent.com/PDM4AR/exercises/master/src/pdm4ar/exercises_def/ex14/test_cases/config_2.yaml) | [Carte scénario 1](https://raw.githubusercontent.com/PDM4AR/exercises/master/src/pdm4ar/exercises_def/ex14/test_cases/config_1.yaml)
-
-## Sources
-
-Les documents universitaires restent attribués à leurs auteurs. Les liens renvoient aux sources originales. Le PDF joint est une compilation de ces références.
+Les documents, codes et données externes restent attribués à leurs auteurs et soumis à leurs propres conditions. Ce dépôt contient une compilation des références, sans réédition des travaux universitaires ni des solutions. L’accès public à une ressource ne garantit pas son droit de redistribution.
