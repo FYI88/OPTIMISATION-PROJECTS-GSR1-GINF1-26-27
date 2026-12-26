@@ -1,0 +1,15 @@
+{
+  "project": "01",
+  "utc": "2026-12-26T13:30:05.964467+00:00",
+  "files": [
+    {
+      "file": "rapport-original.pdf",
+      "source": "https://aa222.stanford.edu/wp-content/uploads/2019/04/cox.pdf",
+      "final_url": "https://aa222.stanford.edu/wp-content/uploads/2019/04/cox.pdf",
+      "status": "downloaded",
+      "size": 294563,
+      "sha256": "eb106a32bc5f9aad64c9c904da603229caf1e6dccb529a3d5992940d09d5e09c"
+    }
+  ],
+  "requested_submodules": []
+}

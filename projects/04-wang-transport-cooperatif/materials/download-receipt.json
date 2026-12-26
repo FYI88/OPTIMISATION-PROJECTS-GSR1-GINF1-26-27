@@ -1,0 +1,15 @@
+{
+  "project": "04",
+  "utc": "2026-12-26T13:30:15.751557+00:00",
+  "files": [
+    {
+      "file": "rapport-original.pdf",
+      "source": "https://aa222.stanford.edu/wp-content/uploads/2019/04/wang.pdf",
+      "final_url": "https://aa222.stanford.edu/wp-content/uploads/2019/04/wang.pdf",
+      "status": "downloaded",
+      "size": 522865,
+      "sha256": "68e15723222689d15a7119f07b8e82bbd8dc7629757067de26c99aefc5b3b7ae"
+    }
+  ],
+  "requested_submodules": []
+}

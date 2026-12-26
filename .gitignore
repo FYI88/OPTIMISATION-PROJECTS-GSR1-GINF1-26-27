@@ -1,4 +1,3 @@
-# Fichiers récupérés auprès des auteurs : ne pas les publier par défaut.
-projects/*/materials/
+# Fichiers générés
 __pycache__/
 *.pyc

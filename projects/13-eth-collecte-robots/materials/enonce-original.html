@@ -1,0 +1,468 @@
+<!DOCTYPE html>
+<html lang="en-US">
+  <head>
+    <meta charset="UTF-8">
+    <script>
+        MathJax = {
+          tex: {
+            inlineMath: [['$', '$'], ['\\(', '\\)']]
+          }
+        };
+    </script>
+    <script type="text/javascript" id="MathJax-script" async
+        src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-mml-chtml.js">
+    </script>
+
+<!-- Begin Jekyll SEO tag v2.8.0 -->
+<title>Multi-agent Goal Collection [Final ‘26] | exercises</title>
+<meta name="generator" content="Jekyll v3.10.0" />
+<meta property="og:title" content="Multi-agent Goal Collection [Final ‘26]" />
+<meta property="og:locale" content="en_US" />
+<meta name="description" content="PDM4AR programming exercises [Fall 2026]" />
+<meta property="og:description" content="PDM4AR programming exercises [Fall 2026]" />
+<link rel="canonical" href="https://pdm4ar.github.io/exercises/14-multiagent_collection.html" />
+<meta property="og:url" content="https://pdm4ar.github.io/exercises/14-multiagent_collection.html" />
+<meta property="og:site_name" content="exercises" />
+<meta property="og:type" content="website" />
+<meta name="twitter:card" content="summary" />
+<meta property="twitter:title" content="Multi-agent Goal Collection [Final ‘26]" />
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"WebPage","description":"PDM4AR programming exercises [Fall 2026]","headline":"Multi-agent Goal Collection [Final ‘26]","url":"https://pdm4ar.github.io/exercises/14-multiagent_collection.html"}</script>
+<!-- End Jekyll SEO tag -->
+
+    <link rel="preconnect" href="https://fonts.gstatic.com">
+    <link rel="preload" href="https://fonts.googleapis.com/css?family=Open+Sans:400,700&display=swap" as="style" type="text/css" crossorigin>
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="theme-color" content="#157878">
+    <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+    <link rel="stylesheet" href="/exercises/assets/css/style.css?v=eeee5d3d266067d7ebb5df888add24fba814fe63">
+    <!-- start custom head snippets, customize with your own _includes/head-custom.html file -->
+
+<!-- Setup Google Analytics -->
+
+
+
+<!-- You can set your favicon here -->
+<!-- link rel="shortcut icon" type="image/x-icon" href="/exercises/favicon.ico" -->
+
+<!-- end custom head snippets -->
+
+
+  </head>
+  <body>
+    <a id="skip-to-content" href="#content">Skip to the content.</a>
+
+    <header class="page-header" role="banner">
+      <h1 class="project-name">Multi-agent Goal Collection [Final ‘26]</h1>
+      <h2 class="project-tagline">PDM4AR programming exercises [Fall 2026]</h2>
+      
+        <a href="https://github.com/PDM4AR/exercises" class="btn">View on GitHub</a>
+        <a href="https://pdm4ar.github.io/exercises" class="btn">Back to Home</a>
+      
+      
+    </header>
+
+    <main id="content" class="main-content" role="main">
+      <h1 id="multi-agent-goal-collection-final-26">Multi-agent Goal Collection [Final ‘26]</h1>
+
+<h2 id="problem-description">Problem description</h2>
+<p>Your task is to implement a planning and control system for a fleet of differential drive robots. The robots navigate the environment, collect goals, and deliver them to any collection point. Pickups and deliveries are triggered when the robot’s reference point <code class="language-plaintext highlighter-rouge">(x, y)</code> (its center) lies inside the corresponding polygon. Each robot has a scenario-defined carrying capacity and automatically unloads its complete inventory at a collection point.
+To test your agent, you are provided with a simulation environment. The environment provides observations to each agent at each time step and expects control commands in return. Additionally, a one-time global planning phase occurs before the simulation starts, allowing you to coordinate all agents to maximize overall efficiency.</p>
+
+<p>See below an image of the environment:</p>
+
+<p><img src="/exercises/img/ex14_warehouse_example.png" alt="image"></p>
+
+<h2 id="task-overview">Task Overview</h2>
+
+<p>You can find all <code class="language-plaintext highlighter-rouge">TODOs</code> for this exercise in <code class="language-plaintext highlighter-rouge">src/pdm4ar/exercises/ex14/agent.py</code>. Feel free to add addition files under <code class="language-plaintext highlighter-rouge">src/pdm4ar/exercises/ex14/</code> if needed. We will replace the entire <code class="language-plaintext highlighter-rouge">ex14</code> folder with your submission when evaluating on the server.</p>
+
+<h3 id="1-one-time-global-planning">1. One-time Global Planning</h3>
+
+<p>To develop your own global planner, implement the <code class="language-plaintext highlighter-rouge">Pdm4arGlobalPlanner.send_plan(...)</code> method. The method receives an <code class="language-plaintext highlighter-rouge">Ex14InitSimGlobalObservations</code> object and generates a serialized global plan in <code class="language-plaintext highlighter-rouge">str</code> type, which will be broadcast to all agents. You can encode any information you want into this global plan.</p>
+
+<p>Every agent exposes an <code class="language-plaintext highlighter-rouge">Pdm4arAgent.on_receive_global_plan(...)</code> callback which is called when the global plan is received. You can use this callback to parse the received global plan and initialize your agent’s internal states.</p>
+
+<p>To help to define and serialize/deserialize structured message (i.e., the global plan), we provide an example using <code class="language-plaintext highlighter-rouge">Pydantic</code> in the template code. You can choose to use this method or any other methods you prefer (e.g., JSON, pure string, etc.).</p>
+
+<h4 id="note">Note:</h4>
+<p><code class="language-plaintext highlighter-rouge">Pdm4arAgent.on_receive_global_plan(...)</code> is called <strong>only once</strong> at the beginning of the simulation, after <code class="language-plaintext highlighter-rouge">Pdm4arAgent.on_episode_init(...)</code> is called for each agent but before the first call to <code class="language-plaintext highlighter-rouge">Pdm4arAgent.get_commands(...)</code>.</p>
+
+<h4 id="available-data-structures">Available Data Structures:</h4>
+
+<p><code class="language-plaintext highlighter-rouge">src/pdm4ar/exercises_def/ex14/simulation/simulator.py::Ex14InitSimGlobalObservations</code> extends the base <code class="language-plaintext highlighter-rouge">dg_commons</code> observation for this exercise and contains:</p>
+<ul>
+  <li>Initial positions of all robots</li>
+  <li>Locations and values of all goals (as local <code class="language-plaintext highlighter-rouge">ValuedSharedPolygonGoal</code> objects; each goal also exposes its optional <code class="language-plaintext highlighter-rouge">assigned_robot</code>)</li>
+  <li>Locations of all collection points (as <code class="language-plaintext highlighter-rouge">shared_goals.py::CollectionPoint</code> objects)</li>
+  <li>The carrying capacity of each robot in <code class="language-plaintext highlighter-rouge">agent_capacities</code>
+</li>
+  <li>All map information (boundaries and static obstacles)</li>
+</ul>
+
+<p>The global planner also receives each robot’s model geometry and parameters through <code class="language-plaintext highlighter-rouge">players_obs</code>. Include capacities, goal values, ownership, and collection-point information in the broadcast if the agents need them: these are not all present in the per-step sensor observations.</p>
+
+<p><code class="language-plaintext highlighter-rouge">src/pdm4ar/exercises/ex14/agent.py::GlobalPlanMessage</code> is an example <code class="language-plaintext highlighter-rouge">Pydantic</code> model for defining a structured global plan message. You can modify it or create your own structure as needed.</p>
+
+<h3 id="2-agent-control">2. Agent Control</h3>
+<p>After the global planning phase, the simulation starts. Each robot is controlled by an instance of a <code class="language-plaintext highlighter-rouge">Pdm4arAgent</code> which inherits from the base class <code class="language-plaintext highlighter-rouge">Agent</code>. You must implement your agent by:</p>
+
+<ol>
+  <li>
+<strong>Overriding <code class="language-plaintext highlighter-rouge">on_episode_init(init_obs: InitSimObservations)</code></strong>: This method is called once at the beginning of the simulation for each agent. The <code class="language-plaintext highlighter-rouge">InitSimObservations</code> object contains:
+    <ul>
+      <li>
+<code class="language-plaintext highlighter-rouge">my_name</code>: The agent’s unique player name</li>
+      <li>
+<code class="language-plaintext highlighter-rouge">seed</code>: Random seed for reproducibility</li>
+      <li>
+<code class="language-plaintext highlighter-rouge">dg_scenario</code>: The scenario information (boundaries, static obstacles)</li>
+      <li>
+<code class="language-plaintext highlighter-rouge">goal</code>: The agent’s individual goal (NOT used in this exercise)</li>
+      <li>
+<code class="language-plaintext highlighter-rouge">model_geometry</code>: The robot’s geometry (<code class="language-plaintext highlighter-rouge">DiffDriveGeometry</code>)</li>
+      <li>
+<code class="language-plaintext highlighter-rouge">model_params</code>: The robot’s dynamic parameters (<code class="language-plaintext highlighter-rouge">DiffDriveParameters</code>)</li>
+    </ul>
+  </li>
+  <li>
+    <p><strong>Overriding <code class="language-plaintext highlighter-rouge">on_receive_global_plan(serialized_msg: str)</code></strong>: This method receives the string returned by the global planner’s <code class="language-plaintext highlighter-rouge">send_plan(...)</code> method. You can deserialize it here and store the information for use during execution.</p>
+  </li>
+  <li>
+<strong>Overriding <code class="language-plaintext highlighter-rouge">get_commands(sim_obs: Ex14SimObservations) -&gt; DiffDriveCommands</code></strong>: This method is called every <code class="language-plaintext highlighter-rouge">dt_commands</code> seconds (0.1s by default) and must return control commands. <code class="language-plaintext highlighter-rouge">Ex14SimObservations</code> extends the base <code class="language-plaintext highlighter-rouge">dg_commons</code> observation with:
+    <ul>
+      <li>
+<code class="language-plaintext highlighter-rouge">players</code>: A mapping of player names to <code class="language-plaintext highlighter-rouge">Ex14PlayerObservations</code> objects, which contain:
+        <ul>
+          <li>
+<code class="language-plaintext highlighter-rouge">state</code>: The player’s current state (e.g., <code class="language-plaintext highlighter-rouge">DiffDriveState</code>)</li>
+          <li>
+<code class="language-plaintext highlighter-rouge">occupancy</code>: The player’s footprint polygon</li>
+          <li>
+<code class="language-plaintext highlighter-rouge">collected_goal_ids</code>: The IDs of the goals currently carried by this player</li>
+        </ul>
+      </li>
+      <li>
+<code class="language-plaintext highlighter-rouge">time</code>: The current simulation time</li>
+      <li>
+<code class="language-plaintext highlighter-rouge">available_goals</code>: A mapping of goal IDs to <code class="language-plaintext highlighter-rouge">SharedGoalObservation</code> objects (only includes goals not yet collected), each containing:
+        <ul>
+          <li>
+<code class="language-plaintext highlighter-rouge">occupancy</code>: The goal’s polygon footprint</li>
+        </ul>
+      </li>
+    </ul>
+  </li>
+</ol>
+
+<p><img class="emoji" title=":warning:" alt=":warning:" src="https://github.githubassets.com/images/icons/emoji/unicode/26a0.png" height="20" width="20"> Your own player observation is always included. Other players and available goals are filtered by sensor range and line of sight (see <a href="#obs-sensor">Observations and Sensors</a>).</p>
+
+<h4 id="simulation-loop">Simulation loop</h4>
+<p>At the beginning of the simulation, the method <code class="language-plaintext highlighter-rouge">on_episode_init</code> is called for each agent.</p>
+
+<p>After initialization and the one-time global-plan broadcast, the simulation advances in 0.01 s steps. It calls <code class="language-plaintext highlighter-rouge">get_commands</code> every 0.1 s for each robot that has not been disabled, holding the latest command between calls.
+The method <code class="language-plaintext highlighter-rouge">get_commands</code> receives the latest “sensed” observations and is expected to return control commands.</p>
+
+<p><img src="https://user-images.githubusercontent.com/18750753/144580159-d4d29506-03b2-49b9-b4b8-3cde701cc7d4.png" alt="sim2agent"></p>
+
+<h4 id="obs-sensor">Observations and Sensors</h4>
+<p>The observations are computed assuming a 2D Lidar sensor with 360-degree field of view and a detection range of <strong>5 meters</strong>. This means they contain information only about non-occluded players and goals. The sensor is implemented using the <code class="language-plaintext highlighter-rouge">FovObsFilter</code> class, which filters the full observations based on line-of-sight.</p>
+
+<p>Another robot or goal in the gray (occluded) area would not be visible to the agent:</p>
+
+<p><img src="https://user-images.githubusercontent.com/18750753/207558372-afd91da4-4e0d-47a0-ae54-eb6dc7e013f4.png" alt="image"></p>
+
+<p>In addition to the agent’s own observation, <code class="language-plaintext highlighter-rouge">sim_obs.players</code> includes other robots whose footprints intersect its visible sensor area. Similarly, <code class="language-plaintext highlighter-rouge">sim_obs.available_goals</code> only includes goals that are:</p>
+<ul>
+  <li>Not yet collected by any agent</li>
+  <li>Within sensor range and line-of-sight</li>
+</ul>
+
+<p><strong>Important</strong>: All static obstacles are known beforehand (available in <code class="language-plaintext highlighter-rouge">init_obs.dg_scenario.static_obstacles</code>), but other robots are dynamic obstacles that must be detected via the sensor.</p>
+
+<h3 id="rules-and-mechanics">Rules and Mechanics</h3>
+
+<ol>
+  <li>
+    <p><strong>No communication after global planning</strong>: After the initial global planning phase, each robot operates independently based on its local observations and the pre-computed global plan. <strong>No further explicit communication between robots is allowed (no shared global state, shared memory, inter-agent messaging, file sharing, etc.).</strong></p>
+  </li>
+  <li>
+    <p><strong>Automatic goal collection</strong>: When a robot with spare capacity enters a goal’s polygon, it automatically picks up that goal. This is handled by the <code class="language-plaintext highlighter-rouge">SharedPolygonGoalsManager</code> in the simulator.</p>
+  </li>
+  <li>
+    <p><strong>Automatic goal delivery</strong>: When a robot with a non-empty inventory enters a collection point’s polygon, it automatically drops off every carried goal. This is also handled by the <code class="language-plaintext highlighter-rouge">SharedPolygonGoalsManager</code>.</p>
+  </li>
+  <li>
+    <p><strong>Varying capacity</strong>: Each robot’s capacity is defined by its scenario <code class="language-plaintext highlighter-rouge">capacity</code> field (default: 1) and is available to the global planner through <code class="language-plaintext highlighter-rouge">agent_capacities</code>. Carried goals remain in that robot’s inventory until delivery.</p>
+  </li>
+  <li>
+    <p><strong>Goal ownership</strong>: A goal may have an <code class="language-plaintext highlighter-rouge">assigned_robot</code>. Any robot can collect and deliver it, but it counts only when the assigned robot delivers it. If another robot delivers it, the goal earns neither the delivery reward nor its revenue. Goals without an assignment count for any robot.</p>
+  </li>
+  <li>
+<strong>Goal values</strong>: Every goal has an integer <code class="language-plaintext highlighter-rouge">value</code> between 10 and 100 dollars. The revenue earned for a goal decays linearly with the time at which it is <strong>delivered</strong> (not picked up):
+    <div class="language-python highlighter-rouge">
+<div class="highlight"><pre class="highlight"><code><span class="n">revenue_i</span> <span class="o">=</span> <span class="n">value_i</span> <span class="o">*</span> <span class="nb">max</span><span class="p">(</span><span class="mf">0.2</span><span class="p">,</span> <span class="mf">1.0</span> <span class="o">-</span> <span class="n">t_i</span> <span class="o">/</span> <span class="n">max_sim_time</span><span class="p">)</span>
+</code></pre></div>    </div>
+    <p>where <code class="language-plaintext highlighter-rouge">t_i</code> is the delivery time and <code class="language-plaintext highlighter-rouge">max_sim_time</code> is 60 s. A late delivery still earns at least 20% of the goal’s value, while a goal that is never delivered earns nothing. The order in which the goals are delivered therefore matters: delivering valuable goals early</p>
+  </li>
+  <li>
+    <p><strong>Disable after collision</strong>: A robot that collides with a static obstacle or another robot is disabled: subsequent wheel commands cannot move it, and it remains an obstacle for other robots. The simulator stops requesting commands from disabled robots.</p>
+  </li>
+  <li>
+<strong>Decentralized execution</strong>: Each agent instance runs the same policy you design, acting only on local observations without direct communication.</li>
+</ol>
+
+<h3 id="termination-conditions">Termination Conditions</h3>
+<p>The <em>simulation terminates</em> upon one of the following cases:</p>
+<ul>
+  <li>
+<strong>Physical completion</strong>: All goals have been collected and delivered to collection points (completion is triggered regardless of the goal ownership)</li>
+  <li>
+<strong>Timeout</strong>: Simulation time exceeds <code class="language-plaintext highlighter-rouge">max_sim_time</code> (60 s)</li>
+  <li>
+<strong>All agents collided</strong>: All robots have collided and are disabled</li>
+</ul>
+
+<h3 id="differential-drive-model">Differential drive model</h3>
+<p>The robot is a differential drive robot modeled according to the one seen in <code class="language-plaintext highlighter-rouge">Lecture 4: Steering</code>.</p>
+
+<p>The specific <code class="language-plaintext highlighter-rouge">DiffDriveState</code>, <code class="language-plaintext highlighter-rouge">DiffDriveCommands</code>, <code class="language-plaintext highlighter-rouge">DiffDriveGeometry</code>, and <code class="language-plaintext highlighter-rouge">DiffDriveParameters</code> of the robot are implemented according to the <a href="https://github.com/idsc-frazzoli/dg-commons">dg-commons</a> library.
+We suggest getting familiar with the required basic structures by navigating the code (usually “Ctrl+click” helps).</p>
+
+<p>The robot’s state (<code class="language-plaintext highlighter-rouge">DiffDriveState</code>) includes:</p>
+<ul>
+  <li>
+<code class="language-plaintext highlighter-rouge">x</code>, <code class="language-plaintext highlighter-rouge">y</code>: Position coordinates</li>
+  <li>
+<code class="language-plaintext highlighter-rouge">psi</code>: Heading angle</li>
+</ul>
+
+<p>The control commands (<code class="language-plaintext highlighter-rouge">DiffDriveCommands</code>) specify:</p>
+<ul>
+  <li>
+<code class="language-plaintext highlighter-rouge">omega_l</code>: Left wheel angular velocity in rad/s. Positive values indicate forward rotation.</li>
+  <li>
+<code class="language-plaintext highlighter-rouge">omega_r</code>: Right wheel angular velocity in rad/s. Positive values indicate forward rotation.</li>
+</ul>
+
+<p>Note that the simulator will enforce the following constraints:</p>
+<ul>
+  <li>
+<strong>Actuation limits</strong>: The min/max rotational velocity of the wheels can be found in the <code class="language-plaintext highlighter-rouge">DiffDriveParameters</code> object.</li>
+</ul>
+
+<p>If the actuation limits are violated, the simulator will simply clip the value to the limits. However, the actuation effort penalty will still be computed based on the original command values you provided. See <a href="#performance-criteria-and-scoring">Performance Criteria and Scoring</a> below for details.</p>
+
+<p>The scenario builder uses wheel limits of ±10 rad/s, giving a maximum straight-line speed of 2 m/s. Commands specify wheel velocities directly.</p>
+
+<h2 id="performance-criteria-and-scoring">Performance Criteria and Scoring</h2>
+
+<p>Your solution will be evaluated based on multiple criteria. The performance metrics are defined in <code class="language-plaintext highlighter-rouge">exercises_def/ex14/scoring/perf_metrics.py</code>.</p>
+
+<h3 id="individual-player-metrics-playermetrics">Individual Player Metrics (<code class="language-plaintext highlighter-rouge">PlayerMetrics</code>)</h3>
+<p>For each player, the following metrics are tracked:</p>
+<ul>
+  <li>
+<strong><code class="language-plaintext highlighter-rouge">collided</code></strong>: Whether the player crashed into an obstacle or another robot</li>
+  <li>
+<strong><code class="language-plaintext highlighter-rouge">num_goal_delivered</code></strong>: Number of goals successfully delivered by this player (goals assigned to another robot are not counted)</li>
+  <li>
+<strong><code class="language-plaintext highlighter-rouge">revenue</code></strong>: Time-dependent revenue of the goals counted in <code class="language-plaintext highlighter-rouge">num_goal_delivered</code>
+</li>
+  <li>
+<strong><code class="language-plaintext highlighter-rouge">travelled_distance</code></strong>: Total distance traveled by the player</li>
+  <li>
+<strong><code class="language-plaintext highlighter-rouge">actuation_effort</code></strong>: Integral of absolute wheel velocities</li>
+  <li>
+<strong><code class="language-plaintext highlighter-rouge">avg_computation_time</code></strong>: Average time taken by the <code class="language-plaintext highlighter-rouge">get_commands</code> method</li>
+</ul>
+
+<h3 id="overall-metrics-allplayermetrics">Overall Metrics (<code class="language-plaintext highlighter-rouge">AllPlayerMetrics</code>)</h3>
+<p>The overall performance combines all players’ metrics:</p>
+<ul>
+  <li>
+<strong><code class="language-plaintext highlighter-rouge">num_collided_players</code></strong>: Total number of players that crashed</li>
+  <li>
+<strong><code class="language-plaintext highlighter-rouge">num_goals_delivered</code></strong>: Total number of deliveries by all players, excluding goals delivered by the wrong robot</li>
+  <li>
+<strong><code class="language-plaintext highlighter-rouge">total_revenue</code></strong>: Sum of the time-dependent revenues of those deliveries (see <a href="#rules-and-mechanics">Goal values</a>)</li>
+  <li>
+<strong><code class="language-plaintext highlighter-rouge">total_travelled_distance</code></strong>: Sum of distances traveled by all players</li>
+  <li>
+<strong><code class="language-plaintext highlighter-rouge">max_sim_time</code></strong>: Maximum simulation time allowed</li>
+  <li>
+<strong><code class="language-plaintext highlighter-rouge">task_accomplishment_time</code></strong>: Total time taken to deliver all goals (time when last goal was delivered). It equals <code class="language-plaintext highlighter-rouge">max_sim_time</code> if any goal is not delivered</li>
+  <li>
+<strong><code class="language-plaintext highlighter-rouge">total_actuation_effort</code></strong>: Sum of actuation efforts of all players</li>
+  <li>
+<strong><code class="language-plaintext highlighter-rouge">avg_computation_time</code></strong>: Arithmetic mean of the per-player average <code class="language-plaintext highlighter-rouge">get_commands</code> wall-clock times</li>
+  <li>
+<strong><code class="language-plaintext highlighter-rouge">global_planning_time</code></strong>: Total time spent on global planning (execution time of <code class="language-plaintext highlighter-rouge">send_plan</code> method)</li>
+</ul>
+
+<h3 id="score-function">Score Function</h3>
+<p>The final score is computed by the <code class="language-plaintext highlighter-rouge">reduce_to_score()</code> method in <code class="language-plaintext highlighter-rouge">AllPlayerMetrics</code>:</p>
+
+<div class="language-python highlighter-rouge"><div class="highlight"><pre class="highlight"><code><span class="n">score</span> <span class="o">=</span> <span class="n">num_goals_delivered</span> <span class="o">*</span> <span class="mi">100</span>
+<span class="n">score</span> <span class="o">+=</span> <span class="n">total_revenue</span> <span class="o">*</span> <span class="mf">1.0</span>
+<span class="n">score</span> <span class="o">-=</span> <span class="n">num_collided_players</span> <span class="o">*</span> <span class="mi">500</span>
+<span class="n">score</span> <span class="o">+=</span> <span class="p">(</span><span class="n">max_sim_time</span> <span class="o">-</span> <span class="n">task_accomplishment_time</span><span class="p">)</span> <span class="o">*</span> <span class="mi">10</span>
+<span class="n">score</span> <span class="o">-=</span> <span class="n">total_travelled_distance</span> <span class="o">*</span> <span class="mf">0.5</span>
+<span class="n">score</span> <span class="o">-=</span> <span class="n">total_actuation_effort</span> <span class="o">*</span> <span class="mf">0.01</span>
+<span class="n">score</span> <span class="o">-=</span> <span class="nb">max</span><span class="p">(</span><span class="mf">0.0</span><span class="p">,</span> <span class="n">avg_computation_time</span> <span class="o">-</span> <span class="mf">0.1</span><span class="p">)</span> <span class="o">*</span> <span class="mi">100</span>
+<span class="n">score</span> <span class="o">-=</span> <span class="nb">max</span><span class="p">(</span><span class="mf">0.0</span><span class="p">,</span> <span class="n">global_planning_time</span> <span class="o">-</span> <span class="mi">60</span><span class="p">)</span> <span class="o">*</span> <span class="mi">10</span>
+</code></pre></div></div>
+
+<p><strong>Key takeaways</strong>:</p>
+<ul>
+  <li>
+<strong>Objective</strong>: Maximize the complete score. Each correct delivery earns 100 points plus revenue; completing every goal also unlocks the time bonus. Revenue alone is not the objective.</li>
+  <li>
+<strong>Collision penalty</strong>: 500 point penalty per collided robot. Avoid collisions!</li>
+  <li>
+<strong>Plan the order</strong>: Earlier delivery of valuable goals increases revenue, so plan accordingly</li>
+  <li>
+<strong>Respect assignments</strong>: A goal delivered by a robot it is not assigned to earns nothing.</li>
+  <li>
+<strong>Early completion bonus</strong>: If even one goal is missing completion time is 60 s and the bonus is zero</li>
+  <li>
+<strong>Efficiency matters</strong>:
+    <ul>
+      <li>Minimize travel distance (0.5 point penalty per unit distance - highest weight among efficiency metrics)</li>
+      <li>Minimize actuation effort (0.01 point penalty per unit effort)</li>
+    </ul>
+  </li>
+  <li>
+<strong>Computation time budget</strong>: The penalty is <code class="language-plaintext highlighter-rouge">100 * max(0, avg_computation_time - 0.1)</code>. It applies to the mean defined above, not separately to every slow call.</li>
+  <li>
+<strong>Global planning budget</strong>: Keep global planning under 60 seconds (10 point penalty per second over budget). But sometimes spending more time here can be worth it if it leads to better overall performance.</li>
+  <li><strong>Higher scores are better</strong></li>
+</ul>
+
+<h3 id="reference-scores">Reference Scores</h3>
+<p>We provide the scores of the private test cases using our baseline implementation below for your reference:</p>
+
+<table>
+  <thead>
+    <tr>
+      <th>Test Case</th>
+      <th>Reference Score</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>config_freespace_private_1</td>
+      <td>1775.60</td>
+    </tr>
+    <tr>
+      <td>config_freespace_private_2</td>
+      <td>1730.29</td>
+    </tr>
+    <tr>
+      <td>config_single_private_1</td>
+      <td>949.23</td>
+    </tr>
+    <tr>
+      <td>config_single_private_2</td>
+      <td>702.69</td>
+    </tr>
+    <tr>
+      <td>config_warehouse_private_1</td>
+      <td>1273.82</td>
+    </tr>
+    <tr>
+      <td>config_warehouse_private_2</td>
+      <td>1305.71</td>
+    </tr>
+    <tr>
+      <td><strong>Average</strong></td>
+      <td><strong>1289.56</strong></td>
+    </tr>
+  </tbody>
+</table>
+
+<h2 id="test-cases">Test cases</h2>
+<p>You will be tested on 3 different topologies and robot configurations.</p>
+<h3 id="configuration-1---single-robot">Configuration 1 - Single robot</h3>
+<p>The first configuration has a single robot navigating a warehouse-like environment. This case tests your local planner’s ability to avoid obstacles and your global planner’s ability to maximise the total revenue, without coordinating a fleet. 
+<img src="/exercises/img/ex14_single.png" alt="image">
+Here, the fact that some goals are assigned to the robot and some are not makes no difference, as there is a single robot operating. To further stress and test your local controller, we provide you with a <code class="language-plaintext highlighter-rouge">config_0.yaml</code> file with a single goal and a maze-like environment. However, the private test cases for the single robot instance will be more similar to the configuration in the picture above</p>
+
+<h3 id="configuration-2---coordinated-fleet-in-a-warehouse-like-environment">Configuration 2 - Coordinated fleet in a warehouse-like environment</h3>
+<p>The second configuration has multiple robots navigating a warehouse-like environment with tight aisles. This instance will test your framework’s ability to maximize revenue, while avoiding collisions and conflicts between robots in tight spaces. Think of how to resolve these conflicts during the global planning phase or with local avoidance protocols. 
+<img src="/exercises/img/ex14_warehouse_example.png" alt="image"></p>
+
+<h3 id="configuration-3---coordinated-fleet-in-a-freespace-environment">Configuration 3 - Coordinated fleet in a freespace environment</h3>
+<p>The third configuration has multiple robots navigating a freespace environment with randomly placed obstacles.
+<img src="/exercises/img/ex14_freespace.png" alt="image"></p>
+
+<p>The test cases on the server differ from the ones provided locally only by configuration parameters (number of robots, number of goals, map layout, etc.). Your solution should be general enough to handle different scenarios. But don’t be worried, the topology of the environment will remain similar to the ones provided in the local tests. You will be evaluated on two different instances of each configuration.</p>
+
+<h3 id="generate-new-test-cases">Generate new test cases</h3>
+<p>You can create new test cases by adding new configuration files in the <code class="language-plaintext highlighter-rouge">exercises_def/ex14/test_cases/</code> folder and adding them to the list of available configurations in the <code class="language-plaintext highlighter-rouge">exercises_def/ex14/ex14.py</code> file.</p>
+
+<p><img class="emoji" title=":sparkles:" alt=":sparkles:" src="https://github.githubassets.com/images/icons/emoji/unicode/2728.png" height="20" width="20"> We provide a script to generate random configurations for this exercise at <code class="language-plaintext highlighter-rouge">exercises_def/ex14/test_cases/random_config.py</code>. Feel free to modify and use it to create new test cases for your own testing.</p>
+
+<h2 id="run-the-exercise">Run the exercise</h2>
+
+<p>Run the exercise with:</p>
+<div class="language-shell highlighter-rouge"><div class="highlight"><pre class="highlight"><code>python path/to/src/pdm4ar/main.py <span class="nt">--exercise</span> 14
+</code></pre></div></div>
+<p>or:</p>
+<div class="language-shell highlighter-rouge"><div class="highlight"><pre class="highlight"><code>python path/to/src/pdm4ar/main.py <span class="nt">-e</span> 14
+</code></pre></div></div>
+
+<h2 id="view-the-report">View the report</h2>
+<p>Once you run a simulation, a report containing the performance metrics and a visualization of the episode is generated. Click the <code class="language-plaintext highlighter-rouge">data nodes</code> button in the top bar of the report to show the generated visualizations.</p>
+
+<p><img src="/exercises/img/data_nodes_report.png" alt="image"></p>
+
+<h2 id="suggestions-and-tips">Suggestions and Tips</h2>
+
+<p><strong>Planning vs Control rate</strong>:
+The simulator invokes the <code class="language-plaintext highlighter-rouge">get_commands</code> method at 10 Hz (every 0.1s). While the agent is expected to provide new commands every 0.1s, the (re-)planning rate can probably be lower. Consider decoupling the planning and control rate for better performance overall. For example, you might recompute paths every 0.5s but update control commands every 0.1s.</p>
+
+<p><strong>Decentralized solutions and game theory</strong>:
+Note that every robot is running <em>“the same”</em> agent that you designed. Try to leverage this to your advantage. To coordinate and plan in the proximity of other robots, you know that they would react exactly as you would. This can be used for implicit coordination without communication.</p>
+
+<p><strong>Early development</strong>:
+Note that running your agent in closed loop might not be the best way to build early prototypes. Adding custom visualization might be tedious and creating the animation might take some seconds every time. We suggest developing and testing first your agent’s planning on a specific snapshot of the environment.</p>
+
+<p><strong>Test on different instances</strong>:
+To avoid hard-coded solutions, we will test your submissions on different instances of the environment. You can make sure that your solution can deal with different instances by changing the parameters in the config files or by creating new ones in the folder <code class="language-plaintext highlighter-rouge">exercises_def/ex14/test_cases/</code>. If you create new configs, make sure to add them to the <code class="language-plaintext highlighter-rouge">exercises_def/ex14/ex14.py</code> file in the appropriate method.</p>
+
+<p><strong>Test faster</strong>:
+The standard student runner renders an animation after each simulation. Its rendering parameters are in <code class="language-plaintext highlighter-rouge">exercises_def/ex14/ex14.py::_ex14_vis</code>. Animation rendering is separate from scoring and is not part of <code class="language-plaintext highlighter-rouge">global_planning_time</code> or the per-command computation metric.</p>
+
+<p><strong>Use the global planner wisely</strong>:
+The one-time global planning phase is powerful. Consider:</p>
+<ul>
+  <li>Task allocation: Which robot should collect which goals? and in which order?</li>
+  <li>Path planning: Pre-compute collision-free paths or waypoints</li>
+  <li>Coordination: Design strategies to avoid deadlocks and conflicts</li>
+</ul>
+
+<p><strong>Handle dynamic obstacles</strong>:
+While static obstacles are known in advance, other robots are dynamic obstacles. Your control policy in <code class="language-plaintext highlighter-rouge">get_commands</code> should:</p>
+<ul>
+  <li>React to observed robots in real-time</li>
+  <li>Use the global plan as a high-level guide</li>
+  <li>Implement local collision avoidance</li>
+</ul>
+
+<p><strong>Monitor goal availability</strong>:
+The <code class="language-plaintext highlighter-rouge">sim_obs.available_goals</code> dictionary only includes uncollected goals currently visible to the sensor. A goal can disappear because it was collected, left sensor range, or became occluded. Keep the global plan’s goal information and track observed pickup/inventory events. The agent’s own <code class="language-plaintext highlighter-rouge">collected_goal_ids</code> tuple is always available in its player observation.</p>
+
+<p><strong>Debug using observations</strong>:
+You can return extra information for visualization using the <code class="language-plaintext highlighter-rouge">on_get_extra()</code> method in your agent. This information can be visualized in the report.</p>
+
+
+      <footer class="site-footer">
+        
+          <span class="site-footer-owner"><a href="https://github.com/PDM4AR/exercises">exercises</a> is maintained by <a href="https://github.com/PDM4AR">PDM4AR</a>.</span>
+        
+        <span class="site-footer-credits">This page was generated by <a href="https://pages.github.com">GitHub Pages</a>.</span>
+      </footer>
+    </main>
+  </body>
+</html>

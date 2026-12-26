@@ -1,0 +1,23 @@
+{
+  "project": "12",
+  "utc": "2026-12-26T13:31:52.116311+00:00",
+  "files": [
+    {
+      "file": "enonce-original.pdf",
+      "source": "https://itlims-zsis.meil.pw.edu.pl/pomoce/OPTYM/2023/Projects/P2/Project_No2.pdf",
+      "final_url": "https://itlims-zsis.meil.pw.edu.pl/pomoce/OPTYM/2023/Projects/P2/Project_No2.pdf",
+      "status": "downloaded",
+      "size": 159056,
+      "sha256": "6c90b2fa4e7b736e7061b443364adf8526d1894933eac3fcb897b8073fbac9d6"
+    },
+    {
+      "file": "OptoFoil.zip",
+      "source": "https://itlims-zsis.meil.pw.edu.pl/pomoce/OPTYM/2023/Projects/P2/OptoFoil.zip",
+      "final_url": "https://itlims-zsis.meil.pw.edu.pl/pomoce/OPTYM/2023/Projects/P2/OptoFoil.zip",
+      "status": "downloaded",
+      "size": 592778,
+      "sha256": "0d70267012a56dc15ad050a178bab0914f2bb71e474bd63f95363fc40c2f329a"
+    }
+  ],
+  "requested_submodules": []
+}

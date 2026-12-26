@@ -1,0 +1,15 @@
+{
+  "project": "05",
+  "utc": "2026-12-26T13:30:17.683111+00:00",
+  "files": [
+    {
+      "file": "rapport-original.pdf",
+      "source": "https://aa222.stanford.edu/wp-content/uploads/2019/04/sunberg.pdf",
+      "final_url": "https://aa222.stanford.edu/wp-content/uploads/2019/04/sunberg.pdf",
+      "status": "downloaded",
+      "size": 298701,
+      "sha256": "fe8330cbd1b8aa22d53eb514786cada915f8ece32a715f8a93ba32ea621e44a3"
+    }
+  ],
+  "requested_submodules": []
+}

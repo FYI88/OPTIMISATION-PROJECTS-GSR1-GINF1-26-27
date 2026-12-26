@@ -1,0 +1,15 @@
+{
+  "project": "07",
+  "utc": "2026-12-26T13:30:43.031477+00:00",
+  "files": [
+    {
+      "file": "rapport-original.pdf",
+      "source": "https://aa222.stanford.edu/wp-content/uploads/2019/04/Corso_AA222_FinalReport.pdf",
+      "final_url": "https://aa222.stanford.edu/wp-content/uploads/2019/04/Corso_AA222_FinalReport.pdf",
+      "status": "downloaded",
+      "size": 364672,
+      "sha256": "e815bd14395951f9dd6e890e70abb9ffc0fc2cdee6d393b0db06157b92e97fdf"
+    }
+  ],
+  "requested_submodules": []
+}

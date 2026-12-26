@@ -1,0 +1,23 @@
+{
+  "project": "02",
+  "utc": "2026-12-26T13:30:10.060539+00:00",
+  "files": [
+    {
+      "file": "rapport-original.pdf",
+      "source": "https://aa222.stanford.edu/wp-content/uploads/2019/04/messien.pdf",
+      "final_url": "https://aa222.stanford.edu/wp-content/uploads/2019/04/messien.pdf",
+      "status": "downloaded",
+      "size": 141198,
+      "sha256": "a403d502f127e9b4cc1ff8b5f01390a8c285a5c6bd9351207eaea050b7a21dad"
+    },
+    {
+      "file": "wisconsin-original.zip",
+      "source": "https://archive.ics.uci.edu/static/public/15/breast+cancer+wisconsin+original.zip",
+      "final_url": "https://archive.ics.uci.edu/static/public/15/breast+cancer+wisconsin+original.zip",
+      "status": "downloaded",
+      "size": 86541,
+      "sha256": "3f91e49bceb30c0de8ea988344357236f26ed8bd536415ac594226015b6fd84d"
+    }
+  ],
+  "requested_submodules": []
+}

@@ -12,13 +12,13 @@ Depuis la racine du dépôt :
 python tools/fetch_project.py 09 --with-code
 ```
 
-Les fichiers sont enregistrés dans `materials/` avec un reçu de téléchargement et les empreintes SHA-256. Les compléments sont facultatifs (`--include-optional`). Les pages HTML restent des copies de lecture : ouvrir le lien original pour les figures ou les composants externes.
+Les fichiers sont directement accessibles dans [`materials/`](materials/) avec un reçu de téléchargement et les empreintes SHA-256. Les compléments sont facultatifs (`--include-optional`). Les pages HTML restent des copies de lecture : ouvrir le lien original pour les figures ou les composants externes.
 
 ## Documents, code et données
 
 | Fichier | Source | Rôle |
 |---|---|---|
-| `starter-AA222Project2.zip` | [Code de départ original Python/Julia et cas de test](https://codeload.github.com/sisl/AA222Project2/zip/b117b905e2c51f10b0d015d0953624c6e07af39e) | Principal |
+| [`starter-AA222Project2.zip`](materials/starter-AA222Project2.zip) | [Code de départ original Python/Julia et cas de test](https://codeload.github.com/sisl/AA222Project2/zip/b117b905e2c51f10b0d015d0953624c6e07af39e) | Principal |
 
 ## Liens complémentaires
 
@@ -28,6 +28,6 @@ Les fichiers sont enregistrés dans `materials/` avec un reçu de téléchargeme
 
 Consignes et code dans le dépôt original. Licence de redistribution non identifiée ; télécharger directement auprès de l’éditeur.
 
-Aucune solution n'est fournie par ce dossier. Lire les sources avant toute nouvelle implémentation, citer les auteurs et maintenir les matériaux externes hors des commits. Les fichiers locaux ne prouvent pas que les modèles ont été reproduits.
+Aucune solution n'est fournie par ce dossier. Lire les sources avant toute nouvelle implémentation, citer les auteurs et respecter les licences et conditions de réutilisation des matériaux externes. Les fichiers locaux ne prouvent pas que les modèles ont été reproduits.
 
 [Manifeste exploitable par les agents](sources.json) · [Retour aux projets](../README.md)

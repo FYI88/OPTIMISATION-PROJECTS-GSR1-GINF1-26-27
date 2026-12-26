@@ -1,0 +1,23 @@
+{
+  "project": "11",
+  "utc": "2026-12-26T13:31:48.224469+00:00",
+  "files": [
+    {
+      "file": "enonce-original.html",
+      "source": "https://smdogroup.github.io/ae6310/jupyter/2025_project/Class_Project_Description.html",
+      "final_url": "https://smdogroup.github.io/ae6310/jupyter/2025_project/Class_Project_Description.html",
+      "status": "downloaded",
+      "size": 35190,
+      "sha256": "4ac9dab673282521c44583c8b51232f8383477f5adf540f42c462a914f5d0101"
+    },
+    {
+      "file": "atmos_1976.py",
+      "source": "https://raw.githubusercontent.com/OpenMDAO/dymos/daeee14c451694fc29f0f510457e2d5eac967efc/dymos/models/atmosphere/atmos_1976.py",
+      "final_url": "https://raw.githubusercontent.com/OpenMDAO/dymos/daeee14c451694fc29f0f510457e2d5eac967efc/dymos/models/atmosphere/atmos_1976.py",
+      "status": "downloaded",
+      "size": 159830,
+      "sha256": "f73fdbc8715d40da1ca2aa1eda279158c479d2642716b37d1889dd1041ecc2ea"
+    }
+  ],
+  "requested_submodules": []
+}

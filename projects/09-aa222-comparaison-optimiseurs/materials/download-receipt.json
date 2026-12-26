@@ -1,0 +1,15 @@
+{
+  "project": "09",
+  "utc": "2026-12-26T13:31:43.817287+00:00",
+  "files": [
+    {
+      "file": "starter-AA222Project2.zip",
+      "source": "https://codeload.github.com/sisl/AA222Project2/zip/b117b905e2c51f10b0d015d0953624c6e07af39e",
+      "final_url": "https://codeload.github.com/sisl/AA222Project2/zip/b117b905e2c51f10b0d015d0953624c6e07af39e",
+      "status": "downloaded",
+      "size": 14075,
+      "sha256": "fd531ea9abacdbe8c73a6cb9df4fcc9087be14846bd539b9bf4d72ceabb433c4"
+    }
+  ],
+  "requested_submodules": []
+}

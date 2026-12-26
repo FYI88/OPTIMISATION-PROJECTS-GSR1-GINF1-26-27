@@ -1,0 +1,39 @@
+{
+  "project": "10",
+  "utc": "2026-12-26T13:31:46.652871+00:00",
+  "files": [
+    {
+      "file": "enonce-original.html",
+      "source": "https://smdogroup.github.io/ae6310/jupyter/2026_project/race_car_problem.html",
+      "final_url": "https://smdogroup.github.io/ae6310/jupyter/2026_project/race_car_problem.html",
+      "status": "downloaded",
+      "size": 76392,
+      "sha256": "28113ef1e862eadd1aee7a0601116bc2b56cf12e658c15cdb51248aac426cb65"
+    },
+    {
+      "file": "berlin_2018.csv",
+      "source": "https://raw.githubusercontent.com/TUMFTM/global_racetrajectory_optimization/a9995e2f5407f22eb7fb9dceac2b71a35276bb41/inputs/tracks/berlin_2018.csv",
+      "final_url": "https://raw.githubusercontent.com/TUMFTM/global_racetrajectory_optimization/a9995e2f5407f22eb7fb9dceac2b71a35276bb41/inputs/tracks/berlin_2018.csv",
+      "status": "downloaded",
+      "size": 66339,
+      "sha256": "a680e8e94cde7c3e91abaf2b1613c45a9d490e798d8b171dc80619c56a35c5c2"
+    },
+    {
+      "file": "f1-circuits.zip",
+      "source": "https://codeload.github.com/bacinger/f1-circuits/zip/fda4a2f74728fa033c81ba8d3b628966a4a095d2",
+      "final_url": "https://codeload.github.com/bacinger/f1-circuits/zip/fda4a2f74728fa033c81ba8d3b628966a4a095d2",
+      "status": "downloaded",
+      "size": 101278,
+      "sha256": "136aa3419ffb10e5ed502835b653657ac9c3abb819a15eef132b3ab697d07181"
+    },
+    {
+      "file": "exemple-dymos.html",
+      "source": "https://openmdao.github.io/dymos/examples/racecar/racecar.html",
+      "final_url": "https://openmdao.github.io/dymos/examples/racecar/racecar.html",
+      "status": "downloaded",
+      "size": 148883,
+      "sha256": "aafa59ee792d43c5d3b1392586e37a55ab12d36f4db828e4ebc9121b75098a05"
+    }
+  ],
+  "requested_submodules": []
+}

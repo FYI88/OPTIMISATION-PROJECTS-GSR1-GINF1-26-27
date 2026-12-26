@@ -1,0 +1,23 @@
+{
+  "project": "06",
+  "utc": "2026-12-26T13:30:32.758340+00:00",
+  "files": [
+    {
+      "file": "rapport-original.pdf",
+      "source": "https://aa222.stanford.edu/wp-content/uploads/2019/04/JRWEST_AA222_final_report.pdf",
+      "final_url": "https://aa222.stanford.edu/wp-content/uploads/2019/04/JRWEST_AA222_final_report.pdf",
+      "status": "downloaded",
+      "size": 805214,
+      "sha256": "ffb79a5e804a0cad31696f620ef40612c9baf0bab4e6732377038ef2958bfb34"
+    },
+    {
+      "file": "benchmark-independant.zip",
+      "source": "https://codeload.github.com/jaredthomas68/thomas2022-8-opt-algs-wflop/zip/41d7290b8cc9bf3d90b25d844312f4790037806d",
+      "final_url": "https://codeload.github.com/jaredthomas68/thomas2022-8-opt-algs-wflop/zip/41d7290b8cc9bf3d90b25d844312f4790037806d",
+      "status": "downloaded",
+      "size": 256332,
+      "sha256": "c26475c94fb46d0f658f636eec4a453e686cf44c4460caf52008a4913dc07d9d"
+    }
+  ],
+  "requested_submodules": []
+}

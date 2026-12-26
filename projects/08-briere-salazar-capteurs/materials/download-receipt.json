@@ -1,0 +1,15 @@
+{
+  "project": "08",
+  "utc": "2026-12-26T13:31:43.283175+00:00",
+  "files": [
+    {
+      "file": "rapport-original.pdf",
+      "source": "https://web.stanford.edu/class/aa222/cgi-bin/wordpress/wp-content/uploads/2019/04/briere_salazar.pdf",
+      "final_url": "https://web.stanford.edu/class/aa222/cgi-bin/wordpress/wp-content/uploads/2019/04/briere_salazar.pdf",
+      "status": "downloaded",
+      "size": 1349211,
+      "sha256": "81380b63afc9f03a4c1bfdd5074d173538dac750a4cc0089411d55e1f910878c"
+    }
+  ],
+  "requested_submodules": []
+}

@@ -1,0 +1,47 @@
+{
+  "project": "13",
+  "utc": "2026-12-26T13:31:54.856919+00:00",
+  "files": [
+    {
+      "file": "enonce-original.html",
+      "source": "https://pdm4ar.github.io/exercises/14-multiagent_collection.html",
+      "final_url": "https://pdm4ar.github.io/exercises/14-multiagent_collection.html",
+      "status": "downloaded",
+      "size": 36734,
+      "sha256": "1dc0b8b4d008a51294b6f8ee501b11757c997ecc03011c1ae64c1ff0b37b0ead"
+    },
+    {
+      "file": "config_0.yaml",
+      "source": "https://raw.githubusercontent.com/PDM4AR/exercises/eeee5d3d266067d7ebb5df888add24fba814fe63/src/pdm4ar/exercises_def/ex14/test_cases/config_0.yaml",
+      "final_url": "https://raw.githubusercontent.com/PDM4AR/exercises/eeee5d3d266067d7ebb5df888add24fba814fe63/src/pdm4ar/exercises_def/ex14/test_cases/config_0.yaml",
+      "status": "downloaded",
+      "size": 1556,
+      "sha256": "bbd53ec2d6e50e32a1451aa72b803f80ef9ce575af9db4f98675883425e2c5be"
+    },
+    {
+      "file": "config_1.yaml",
+      "source": "https://raw.githubusercontent.com/PDM4AR/exercises/eeee5d3d266067d7ebb5df888add24fba814fe63/src/pdm4ar/exercises_def/ex14/test_cases/config_1.yaml",
+      "final_url": "https://raw.githubusercontent.com/PDM4AR/exercises/eeee5d3d266067d7ebb5df888add24fba814fe63/src/pdm4ar/exercises_def/ex14/test_cases/config_1.yaml",
+      "status": "downloaded",
+      "size": 1243,
+      "sha256": "3fd8aefd44c11bd1ae65de12d760959732a28ba5bc8089593bb01d0faf3da85f"
+    },
+    {
+      "file": "config_2.yaml",
+      "source": "https://raw.githubusercontent.com/PDM4AR/exercises/eeee5d3d266067d7ebb5df888add24fba814fe63/src/pdm4ar/exercises_def/ex14/test_cases/config_2.yaml",
+      "final_url": "https://raw.githubusercontent.com/PDM4AR/exercises/eeee5d3d266067d7ebb5df888add24fba814fe63/src/pdm4ar/exercises_def/ex14/test_cases/config_2.yaml",
+      "status": "downloaded",
+      "size": 1808,
+      "sha256": "76173610cee0987741080d3bf26dea6e65d753162623d48109fb622c635ca61f"
+    },
+    {
+      "file": "config_3.yaml",
+      "source": "https://raw.githubusercontent.com/PDM4AR/exercises/eeee5d3d266067d7ebb5df888add24fba814fe63/src/pdm4ar/exercises_def/ex14/test_cases/config_3.yaml",
+      "final_url": "https://raw.githubusercontent.com/PDM4AR/exercises/eeee5d3d266067d7ebb5df888add24fba814fe63/src/pdm4ar/exercises_def/ex14/test_cases/config_3.yaml",
+      "status": "downloaded",
+      "size": 4739,
+      "sha256": "7079a77dd0b88ce4e7f658bf9d0ba011442d530abbb0257afe2dcd8e34945368"
+    }
+  ],
+  "requested_submodules": []
+}
